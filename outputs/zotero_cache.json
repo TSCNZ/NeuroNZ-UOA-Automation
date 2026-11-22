@@ -4445,6 +4445,186 @@
   ],
   "evidence": [
     {
+      "stable_id": "E053",
+      "zotero_key": "TN8VWMHL",
+      "zotero_version": 969,
+      "title": "Preventing Fatal Stroke: The Hidden Survival Benefit of Left Atrial Appendage Occlusion in Cardiac Surgery.",
+      "summary": "Atrial fibrillation (AF) affects a greater proportion of cardiac surgery patients than previously appreciated, with pre-operative AF prevalence in Australia and New Zealand recently documented at 14.99%, substantially higher than prior international estimates of 5% to 11%. Both the European Society of Cardiology/European Association of Cardio-Thoracic Surgery (ESC/EACTS) and the Society of Thoracic Surgeons (STS) have now upgraded left atrial appendage occlusion (LAAO) to a Class Ia recommendation for all AF patients undergoing cardiac surgery, based principally on the Left Atrial Appendage Occlusion Study III (LAAOS III); a multicentre randomized trial demonstrating a 33% relative risk reduction in ischemic stroke or systemic embolism with concomitant LAAO (risk ratio 0.66; 95% confidence interval 0.52 to 0.84). Despite these strong guideline endorsements, real-world implementation is critically deficient: in Australia and New Zealand, 77.63% of AF patients undergoing cardiac surgery received no LAA treatment. Critically, ∼21% of all strokes in LAAOS III were fatal, signalling that the stroke reduction LAAO produced, likely prevented fatal stroke. This hidden survival benefit is implied but not explored in the existing data, awaiting only a mortality-powered trial for formal confirmation. The literature to date actively examines stroke prevention and all-cause mortality, yet LAAO fatal stroke prevention is an unreported, and important independent outcome. This review synthesizes the epidemiology, pathophysiology, and trial evidence for LAAO,and appraises the guideline landscape and global implementation gap. In conclusion, LAAO does not merely prevent neurological events; it prevents fatalstrokes.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42843495/",
+      "doi": "10.1016/j.amjcard.2026.10.007",
+      "pmid": "42843495",
+      "item_type": "journalArticle",
+      "date": "2026-Oct-07",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E053",
+        "PMID": "42843495",
+        "Source candidate ID": "pubmed:42843495",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42843495/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "The American journal of cardiology",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Frazer",
+            "lastName": "Kirk"
+          }
+        ],
+        "date": "2026-Oct-07",
+        "volume": "281",
+        "issue": "",
+        "pages": "69-74",
+        "ISSN": "1879-1913",
+        "DOI": "10.1016/j.amjcard.2026.10.007",
+        "journalAbbreviation": "Am J Cardiol",
+        "language": "eng",
+        "PMID": "42843495",
+        "PMCID": "",
+        "rights": "Copyright © 2026. Published by Elsevier Inc.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-10-11T21:09:22Z"
+      },
+      "date_added": "2026-10-11T21:09:31Z",
+      "date_modified": "2026-11-22T22:55:02Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E058",
+      "zotero_key": "C2E9AB5X",
+      "zotero_version": 968,
+      "title": "Estimating the incidence of stroke using national administrative health data: A validation study.",
+      "summary": "There is increasing interest in administrative health data as a cost-effective way to measure stroke incidence and outcomes. This study compared administrative health data with the 'gold-standard' population-based fifth Auckland Regional Community Stroke Study (ARCOS V) and calculated stroke incidence using administrative data for the whole New Zealand population.\nWe linked stroke events from administrative data with ARCOS V data for two districts in the Auckland area. Sensitivity and positive predictive value (PPV) were calculated to assess the validity of administrative data, stratified by ethnicity and deprivation classifications. Population-wide age-specific and age-standardised stroke incidence was reported by sex and ethnicity.\nIn total, 1569 initial stroke events were identified in the administrative data and 1635 in the ARCOS V data between 1 September 2020 and 31 August 2021. Compared with ARCOS V, overall sensitivity was 87% [95%CI, 85%-89%] and PPV was 91% [95%CI, 89%-92%]. Sensitivity and PPVs were highly comparable among Māori, Pacific Peoples, New Zealand Europeans and other ethnicities; also, little difference was observed across different socioeconomic groupings. Age-standardised first-ever stroke incidence for those aged >15 years was estimated to be 110/100,000/year, highest in Pacific Peoples and Māori, with substantial geographic variation, which ranged from 85/100,000 to 127/100,000.\nNew Zealand health administrative data provide accurate estimates of stroke incidence including for ethnic and socioeconomic sub-groups and identified significant geographic variation. This opens opportunities for its use in epidemiological research, stroke monitoring, and development of a virtual stroke register.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/43066618/",
+      "doi": "10.1159/ned/adwag082",
+      "pmid": "43066618",
+      "item_type": "journalArticle",
+      "date": "2026-Nov-21",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E058",
+        "PMID": "43066618",
+        "Source candidate ID": "pubmed:43066618",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/43066618/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "Neuroepidemiology",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Mina",
+            "lastName": "Whyte"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jeroen",
+            "lastName": "Douwes"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Marine Agnes",
+            "lastName": "Corbin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Hayley",
+            "lastName": "Denison"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Daniel John",
+            "lastName": "Exeter"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Balakrishnan",
+            "lastName": "Nair"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Derrick A",
+            "lastName": "Bennett"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Amanda",
+            "lastName": "Thrift"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Suzanne Lyn",
+            "lastName": "Barker-Collo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Peter Alan",
+            "lastName": "Barber"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rita V",
+            "lastName": "Krishnamurthi"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Valery L",
+            "lastName": "Feigin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Anna",
+            "lastName": "Ranta"
+          }
+        ],
+        "date": "2026-Nov-21",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "ISSN": "1423-0208",
+        "DOI": "10.1159/ned/adwag082",
+        "journalAbbreviation": "Neuroepidemiology",
+        "language": "eng",
+        "PMID": "43066618",
+        "PMCID": "",
+        "rights": "© The Author(s) 2026. Published by S. Karger AG.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-11-22T22:54:49Z"
+      },
+      "date_added": "2026-11-22T22:54:59Z",
+      "date_modified": "2026-11-22T22:54:59Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
       "stable_id": "E057",
       "zotero_key": "XHJ9ICA2",
       "zotero_version": 967,
@@ -4962,66 +5142,6 @@
       "date_modified": "2026-10-18T19:47:54Z",
       "condition_ids": [
         "NC-002"
-      ]
-    },
-    {
-      "stable_id": "E053",
-      "zotero_key": "TN8VWMHL",
-      "zotero_version": 948,
-      "title": "Preventing Fatal Stroke: The Hidden Survival Benefit of Left Atrial Appendage Occlusion in Cardiac Surgery.",
-      "summary": "Atrial fibrillation (AF) affects a greater proportion of cardiac surgery patients than previously appreciated, with pre-operative AF prevalence in Australia and New Zealand recently documented at 14.99%, substantially higher than prior international estimates of 5% to 11%. Both the European Society of Cardiology/European Association of Cardio-Thoracic Surgery (ESC/EACTS) and the Society of Thoracic Surgeons (STS) have now upgraded left atrial appendage occlusion (LAAO) to a Class Ia recommendation for all AF patients undergoing cardiac surgery, based principally on the Left Atrial Appendage Occlusion Study III (LAAOS III); a multicentre randomized trial demonstrating a 33% relative risk reduction in ischemic stroke or systemic embolism with concomitant LAAO (risk ratio 0.66; 95% confidence interval 0.52 to 0.84). Despite these strong guideline endorsements, real-world implementation is critically deficient: in Australia and New Zealand, 77.63% of AF patients undergoing cardiac surgery received no LAA treatment. Critically, ∼21% of all strokes in LAAOS III were fatal, signalling that the stroke reduction LAAO produced, likely prevented fatal stroke. This hidden survival benefit is implied but not explored in the existing data, awaiting only a mortality-powered trial for formal confirmation. The literature to date actively examines stroke prevention and all-cause mortality, yet LAAO fatal stroke prevention is an unreported, and important independent outcome. This review synthesizes the epidemiology, pathophysiology, and trial evidence for LAAO,and appraises the guideline landscape and global implementation gap. In conclusion, LAAO does not merely prevent neurological events; it prevents fatalstrokes.",
-      "source_organisation": "",
-      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42843495/",
-      "doi": "10.1016/j.amjcard.2026.10.007",
-      "pmid": "42843495",
-      "item_type": "journalArticle",
-      "date": "2026-Oct-07",
-      "tags": [
-        "category:Journal Article",
-        "nzneuro:condition:NC-072",
-        "nzneuro:phase2",
-        "source-type:Journal Articles",
-        "source:pubmed",
-        "type:evidence",
-        "type:publication"
-      ],
-      "extra": {
-        "NeuroNZ Evidence ID": "E053",
-        "PMID": "42843495",
-        "Source candidate ID": "pubmed:42843495",
-        "Source category": "Published research",
-        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
-        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
-        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42843495/",
-        "NeuroNZ Condition IDs": "NC-072"
-      },
-      "bibliography": {
-        "publicationTitle": "The American journal of cardiology",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Frazer",
-            "lastName": "Kirk"
-          }
-        ],
-        "date": "2026-Oct-07",
-        "volume": "",
-        "issue": "",
-        "pages": "",
-        "ISSN": "1879-1913",
-        "DOI": "10.1016/j.amjcard.2026.10.007",
-        "journalAbbreviation": "Am J Cardiol",
-        "language": "eng",
-        "PMID": "42843495",
-        "PMCID": "",
-        "rights": "Copyright © 2026. Published by Elsevier Inc.",
-        "libraryCatalog": "PubMed",
-        "accessDate": "2026-10-11T21:09:22Z"
-      },
-      "date_added": "2026-10-11T21:09:31Z",
-      "date_modified": "2026-10-14T09:01:20Z",
-      "condition_ids": [
-        "NC-072"
       ]
     },
     {

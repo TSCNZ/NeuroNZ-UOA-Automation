@@ -53,8 +53,75 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
+    "candidate_id": "pubmed:43066618",
+    "title": "Estimating the incidence of stroke using national administrative health data: A validation study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E058",
+    "zotero_key": "C2E9AB5X",
+    "date_added": "2026-11-22T22:54:59Z",
+    "date_modified": "2026-11-22T22:54:59Z",
+    "zotero_version": 968,
+    "source_unavailable_fields": [
+      "volume",
+      "issue",
+      "pages",
+      "PMCID"
+    ]
+  },
+  {
+    "candidate_id": "pubmed:43056625",
+    "title": "Benchmarking heart failure care: the ANZACS-QI Heart Failure Registry Pilot implementation and results (ANZACS-QI 86).",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43055646",
+    "title": "Preliminary Evaluation of the Local Tissue Response, Biocompatibility, and Dural Repair of sFilm-FS, a Novel Bioabsorbable Fibrin Sealant, in a Rabbit Dural Defect Model.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Animal breed match does not establish NZ relevance"
+  },
+  {
     "candidate_id": "pubmed:43026161",
     "title": "Does the adult divisional clinical examination still reflect how physicians practise? A qualitative study of Royal Australasian College of Physicians Fellows' and trainees' perceptions.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43047943",
+    "title": "Spinal toxoplasmosis presents as myelitis in a patient with systemic lupus erythematosus and immunosuppression: a case report.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43060821",
+    "title": "Short-, medium- and long-term sequelae following COVID-19 infection: a network cohort study across multiple Asia-Pacific regions.",
     "collection_key": "XBQFC75N",
     "condition_matches": [],
     "relationship_status": "catalogue linkage pending review",
@@ -85,6 +152,33 @@
   {
     "candidate_id": "pubmed:42976894",
     "title": "Presentation, management, and outcomes of ectopic Cushing syndrome: an international, multicentre, retrospective, cohort study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43041519",
+    "title": "Structural and functional network changes following thalamotomy for focal dystonia: a multimodal MRI study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-021",
+        "name": "Dystonia",
+        "matched_term": "Dystonia",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43037983",
+    "title": "Sudden Deaths From Aneurysmal Subarachnoid Hemorrhage and Proximity to Neurosurgical Tertiary Care.",
     "collection_key": "XBQFC75N",
     "condition_matches": [],
     "relationship_status": "catalogue linkage pending review",
@@ -138,7 +232,7 @@
   },
   {
     "candidate_id": "pubmed:42946313",
-    "title": "Methods for evaluating living guidelines: Early guidance based on practical experience.",
+    "title": "Methods for evaluating living guidelines: early guidance based on practical experience.",
     "collection_key": "XBQFC75N",
     "condition_matches": [],
     "relationship_status": "catalogue linkage pending review",
@@ -191,6 +285,28 @@
     "reason": "Neurological study focus requires review"
   },
   {
+    "candidate_id": "pubmed:42704249",
+    "title": "A randomized controlled trial of a multimodality digital health intervention to aid the delivery of the modified ketogenic diet therapy for epilepsy: The Keto eCoach trial protocol.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-023",
+        "name": "Epilepsy",
+        "matched_term": "Epilepsy",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "F87ISJBS"
+    ],
+    "zotero_key": "F87ISJBS",
+    "evidence_id": "E047",
+    "source_unavailable_fields": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
     "candidate_id": "pubmed:42881068",
     "title": "Changes in modifiable dementia risk factors and subjective cognitive decline in mid and later life.",
     "collection_key": "XBQFC75N",
@@ -235,11 +351,38 @@
     "zotero_key": "TN8VWMHL",
     "evidence_id": "E053",
     "source_unavailable_fields": [
-      "volume",
       "issue",
-      "pages",
       "PMCID"
     ],
+    "status": "metadata_updated_verified",
+    "changed_fields": [
+      "pages",
+      "volume"
+    ],
+    "previous_date_modified": "2026-10-14T09:01:20Z",
+    "date_added": "2026-10-11T21:09:31Z",
+    "date_modified": "2026-11-22T22:55:02Z",
+    "zotero_version": 969
+  },
+  {
+    "candidate_id": "pubmed:42824915",
+    "title": "Stroke reperfusion in Aotearoa New Zealand: 5-year trends and a comparison of stroke clot retrieval and non-stroke clot retrieval centre presenters.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "5KS2YET7"
+    ],
+    "zotero_key": "5KS2YET7",
+    "evidence_id": "E052",
+    "source_unavailable_fields": [],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
@@ -267,92 +410,6 @@
       "pages",
       "PMCID"
     ],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:42800307",
-    "title": "Proteomic signatures during pregnancy: an exploratory cohort study of long-term health indicators.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:42725169",
-    "title": "Kidney Donation After Circulatory Death Is Associated With Sustained Graft Function, Comparable Graft, and Patient Survival.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:42704249",
-    "title": "A randomized controlled trial of a multimodality digital health intervention to aid the delivery of the modified ketogenic diet therapy for epilepsy: The Keto eCoach trial protocol.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-023",
-        "name": "Epilepsy",
-        "matched_term": "Epilepsy",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "F87ISJBS"
-    ],
-    "zotero_key": "F87ISJBS",
-    "evidence_id": "E047",
-    "source_unavailable_fields": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:42699715",
-    "title": "Characteristics of a Cohort of Individuals With SCA27B Associated With Repeat Expansions in FGF14.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-003",
-        "name": "Ataxia",
-        "matched_term": "sca27b",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "PLMUIUQ9"
-    ],
-    "zotero_key": "PLMUIUQ9",
-    "evidence_id": "E042",
-    "source_unavailable_fields": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:42824915",
-    "title": "Stroke reperfusion in Aotearoa New Zealand: 5-year trends and a comparison of stroke clot retrieval and non-stroke clot retrieval centre presenters.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "Stroke",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "5KS2YET7"
-    ],
-    "zotero_key": "5KS2YET7",
-    "evidence_id": "E052",
-    "source_unavailable_fields": [],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
@@ -527,6 +584,28 @@
     "source_unavailable_fields": [
       "PMCID"
     ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:42699715",
+    "title": "Characteristics of a Cohort of Individuals With SCA27B Associated With Repeat Expansions in FGF14.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-003",
+        "name": "Ataxia",
+        "matched_term": "sca27b",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "PLMUIUQ9"
+    ],
+    "zotero_key": "PLMUIUQ9",
+    "evidence_id": "E042",
+    "source_unavailable_fields": [],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },

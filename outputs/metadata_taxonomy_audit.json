@@ -960,6 +960,46 @@
     "date_modified": "2026-10-14T08:50:25Z"
   },
   {
+    "zotero_key": "TN8VWMHL",
+    "kind": "evidence",
+    "title": "Preventing Fatal Stroke: The Hidden Survival Benefit of Left Atrial Appendage Occlusion in Cardiac Surgery.",
+    "condition_ids": [
+      "NC-072"
+    ],
+    "suggested_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "gaps": [
+      "catalogue_relationship_needs_review"
+    ],
+    "date_modified": "2026-11-22T22:55:02Z"
+  },
+  {
+    "zotero_key": "C2E9AB5X",
+    "kind": "evidence",
+    "title": "Estimating the incidence of stroke using national administrative health data: A validation study.",
+    "condition_ids": [
+      "NC-072"
+    ],
+    "suggested_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "gaps": [
+      "catalogue_relationship_needs_review"
+    ],
+    "date_modified": "2026-11-22T22:54:59Z"
+  },
+  {
     "zotero_key": "XHJ9ICA2",
     "kind": "evidence",
     "title": "Socioeconomic deprivation and dementia risk in New Zealand: A modelling study.",
@@ -1058,26 +1098,6 @@
       "catalogue_relationship_needs_review"
     ],
     "date_modified": "2026-10-18T19:47:54Z"
-  },
-  {
-    "zotero_key": "TN8VWMHL",
-    "kind": "evidence",
-    "title": "Preventing Fatal Stroke: The Hidden Survival Benefit of Left Atrial Appendage Occlusion in Cardiac Surgery.",
-    "condition_ids": [
-      "NC-072"
-    ],
-    "suggested_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "Stroke",
-        "basis": "explicit_title"
-      }
-    ],
-    "gaps": [
-      "catalogue_relationship_needs_review"
-    ],
-    "date_modified": "2026-10-14T09:01:20Z"
   },
   {
     "zotero_key": "5KS2YET7",

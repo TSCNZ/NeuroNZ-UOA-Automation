@@ -1,15 +1,15 @@
 {
-  "started_at": "2026-11-15T18:24:35.821333+00:00",
+  "started_at": "2026-11-22T22:54:31.068013+00:00",
   "status": "completed_with_review",
-  "github_run_id": "43746585787",
-  "unresolved_gap_records": 277,
-  "finished_at": "2026-11-15T18:26:58.967275+00:00",
+  "github_run_id": "45080292647",
+  "unresolved_gap_records": 278,
+  "finished_at": "2026-11-22T22:56:54.772878+00:00",
   "mode": "validated_evidence_import",
   "zotero_updates": {
-    "created_verified": 0,
-    "metadata_updated_verified": 0,
-    "duplicates": 17,
-    "review": 15,
+    "created_verified": 1,
+    "metadata_updated_verified": 1,
+    "duplicates": 16,
+    "review": 19,
     "manifest": "outputs/zotero_update_manifest.json"
   },
   "zotero_library_type": "groups",
@@ -24,7 +24,7 @@
     "International Data Systems": 4,
     "Use of NZ Neurological Data": 8,
     "Published Research": 2,
-    "Journal Articles": 17
+    "Journal Articles": 18
   },
   "collections": [
     {
@@ -38,8 +38,8 @@
       "collection_type": "evidence",
       "collection_name": "02 Evidence Log",
       "collection_key": "25TARGNW",
-      "items_fetched": 119,
-      "records_with_stable_id": 119
+      "items_fetched": 120,
+      "records_with_stable_id": 120
     },
     {
       "collection_type": "taxonomy",
@@ -52,9 +52,9 @@
   "quality": {
     "blocker_count": 2,
     "review_count": 38,
-    "review_queue_count": 332,
+    "review_queue_count": 337,
     "source_monitor_count": 18,
-    "candidate_record_count": 32,
+    "candidate_record_count": 37,
     "catalogue_link_checks": 79
   },
   "outputs": [

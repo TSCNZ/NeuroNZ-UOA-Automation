@@ -672,7 +672,7 @@
     ]
   },
   "Journal Articles": {
-    "count": 17,
+    "count": 18,
     "items": [
       {
         "zotero_key": "3Y7YSU2B",
@@ -723,6 +723,14 @@
         "date_modified": "2026-11-01T18:21:55Z"
       },
       {
+        "zotero_key": "C2E9AB5X",
+        "title": "Estimating the incidence of stroke using national administrative health data: A validation study.",
+        "stable_id": "E058",
+        "pmid": "43066618",
+        "date_added": "2026-11-22T22:54:59Z",
+        "date_modified": "2026-11-22T22:54:59Z"
+      },
+      {
         "zotero_key": "ER5M6LXF",
         "title": "Speech-language pathology services for acquired communication disorders among indigenous peoples: A systematic review.",
         "stable_id": "E041",
@@ -768,7 +776,7 @@
         "stable_id": "E053",
         "pmid": "42843495",
         "date_added": "2026-10-11T21:09:31Z",
-        "date_modified": "2026-10-14T09:01:20Z"
+        "date_modified": "2026-11-22T22:55:02Z"
       },
       {
         "zotero_key": "W676JVMB",

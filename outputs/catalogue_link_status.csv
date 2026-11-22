@@ -36,7 +36,7 @@ NZNEURO-050,"NZ Neurologist Workforce 2024 Analysis (Ranta et al., 2026)",https:
 NZNEURO-051,MCNZ Annual Workforce Survey + Data Dashboard,https://www.mcnz.org.nz/about-us/our-data/,ok,200,,HEAD
 NZNEURO-052,NZPB Register - Neuropsychologist Scope,https://psychologistsboard.org.nz/,ok,200,,HEAD
 NZNEURO-053,Health Workforce Information Programme (HWIP),https://www.tewhatuora.govt.nz/for-health-professionals/health-workforce-development/health-workforce-initiatives/health-workforce-information-programme,ok,200,,HEAD
-NZNEURO-032,New Zealand Health Survey (NZHS) - Children 0-14,https://minhealthnz.shinyapps.io/nz-health-survey-2024-25-annual-data-explorer/,ok,200,,HEAD
+NZNEURO-032,New Zealand Health Survey (NZHS) - Children 0-14,https://minhealthnz.shinyapps.io/nz-health-survey-2024-25-annual-data-explorer/,http_error,404,Not Found,GET
 NZNEURO-033,Growing Up in New Zealand,https://www.growingup.co.nz/,ok,200,,HEAD
 NZNEURO-034,Youth Health and Wellbeing Survey,https://msd.govt.nz/about-msd-and-our-work/publications-resources/consultations/youth-health-and-wellbeing-survey-results/index.html,ok,200,,HEAD
 NZNEURO-035,MS prevalence in NZ,https://journals.sagepub.com/doi/10.1177/1352458510379614,http_error,403,Forbidden,GET
@@ -48,7 +48,7 @@ NZNEURO-040,Neurogenetics Research Clinic,https://www.auckland.ac.nz/en/fmhs/res
 NZNEURO-041,Migraine in Aotearoa NZ Survey (MiANZ) 2022,https://migrainefoundation.org.nz/migraine-in-nz/survey-2022-insights/,ok,200,,HEAD
 NZNEURO-042,Voice of Rare Disorders Survey 2025,https://raredisorders.org.nz/about-rare-disorders/white-paper-2026/,ok,200,,HEAD
 NZNEURO-030,"Survey of Family, Income and Employment (SoFIE)",https://www.otago.ac.nz/wellington/research/groups/research-groups-in-the-department-of-public-health/hirp/sofie-health,http_error,403,Forbidden,GET
-NZNEURO-031,New Zealand Health Survey (NZHS) - Adults 15+,https://minhealthnz.shinyapps.io/nz-health-survey-2024-25-annual-data-explorer/,ok,200,,HEAD
+NZNEURO-031,New Zealand Health Survey (NZHS) - Adults 15+,https://minhealthnz.shinyapps.io/nz-health-survey-2024-25-annual-data-explorer/,http_error,404,Not Found,GET
 NZNEURO-013,National Patient Flow (NPF),https://www.tewhatuora.govt.nz/publications/national-patient-flow-file-specification,ok,200,,HEAD
 NZNEURO-014,B4 School Check (Well Child Tamariki Ora),https://www.tewhatuora.govt.nz/for-health-professionals/clinical-guidance/specific-life-stage-health-information/child-health/well-child-tamariki-programme/te-mahau-tarearea-o-tamariki-ora/b4-school-check,ok,200,,HEAD
 NZNEURO-015,Pharmac NPPA Outcome Data,https://schedule.pharmac.govt.nz/nppaoutcomedata.php,ok,200,,HEAD
