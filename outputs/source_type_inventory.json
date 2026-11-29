@@ -672,8 +672,16 @@
     ]
   },
   "Journal Articles": {
-    "count": 18,
+    "count": 23,
     "items": [
+      {
+        "zotero_key": "2WWKXG9P",
+        "title": "Co-creation of APO: a mixed reality stroke rehabilitation application using a holistic indigenous model of health.",
+        "stable_id": "E060",
+        "pmid": "42150177",
+        "date_added": "2026-11-29T23:26:13Z",
+        "date_modified": "2026-11-29T23:26:13Z"
+      },
       {
         "zotero_key": "3Y7YSU2B",
         "title": "Primary care clinicians' perspectives on migraine management in Aotearoa New Zealand: a qualitative study.",
@@ -723,12 +731,36 @@
         "date_modified": "2026-11-01T18:21:55Z"
       },
       {
+        "zotero_key": "8PPPE9UZ",
+        "title": "The Effects of Stroke on Oral Function and Oral Health: A Qualitative Study.",
+        "stable_id": "E061",
+        "pmid": "41979982",
+        "date_added": "2026-11-29T23:26:14Z",
+        "date_modified": "2026-11-29T23:26:14Z"
+      },
+      {
+        "zotero_key": "BM2GKAXV",
+        "title": "A Comparison of Medication Use for End-of-Life in Residents in Aged Residential Care Living With and Without Dementia.",
+        "stable_id": "E059",
+        "pmid": "43100087",
+        "date_added": "2026-11-29T23:26:12Z",
+        "date_modified": "2026-11-29T23:26:12Z"
+      },
+      {
         "zotero_key": "C2E9AB5X",
         "title": "Estimating the incidence of stroke using national administrative health data: A validation study.",
         "stable_id": "E058",
         "pmid": "43066618",
         "date_added": "2026-11-22T22:54:59Z",
         "date_modified": "2026-11-22T22:54:59Z"
+      },
+      {
+        "zotero_key": "DFBDEWBC",
+        "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
+        "stable_id": "E063",
+        "pmid": "43101105",
+        "date_added": "2026-11-29T23:26:17Z",
+        "date_modified": "2026-11-29T23:26:17Z"
       },
       {
         "zotero_key": "ER5M6LXF",
@@ -793,6 +825,14 @@
         "pmid": "42543877",
         "date_added": "2026-11-01T18:21:56Z",
         "date_modified": "2026-11-01T18:21:56Z"
+      },
+      {
+        "zotero_key": "XXANX4T2",
+        "title": "Examining the Feasibility of a Co-designed Digital Health Platform for Preventing Stroke.",
+        "stable_id": "E062",
+        "pmid": "43084028",
+        "date_added": "2026-11-29T23:26:15Z",
+        "date_modified": "2026-11-29T23:26:15Z"
       },
       {
         "zotero_key": "Y5IS5BVH",

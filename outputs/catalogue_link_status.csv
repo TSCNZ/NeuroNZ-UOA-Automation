@@ -45,7 +45,7 @@ NZNEURO-037,Life and Living in Advanced Age (LiLACS),https://lilacsnz.auckland.a
 NZNEURO-038,"Health, Work and Retirement Study (HWR)",https://www.massey.ac.nz/documents/1116/NZLSA_Research_Summary_2014.pdf,ok,200,,HEAD
 NZNEURO-039,"Dementia Prevention Research Clinics (DPRC) - Auckland, Christchurch, Dunedin",https://www.brainresearch.co.nz/clinics/,ok,200,,HEAD
 NZNEURO-040,Neurogenetics Research Clinic,https://www.auckland.ac.nz/en/fmhs/research/our-research-centres/fmhs-university-research-centres/cbr/clinics/neurogenetics-research-clinic.html,ok,200,,HEAD
-NZNEURO-041,Migraine in Aotearoa NZ Survey (MiANZ) 2022,https://migrainefoundation.org.nz/migraine-in-nz/survey-2022-insights/,ok,200,,HEAD
+NZNEURO-041,Migraine in Aotearoa NZ Survey (MiANZ) 2022,https://migrainefoundation.org.nz/migraine-in-nz/survey-2022-insights/,http_error,403,Forbidden,GET
 NZNEURO-042,Voice of Rare Disorders Survey 2025,https://raredisorders.org.nz/about-rare-disorders/white-paper-2026/,ok,200,,HEAD
 NZNEURO-030,"Survey of Family, Income and Employment (SoFIE)",https://www.otago.ac.nz/wellington/research/groups/research-groups-in-the-department-of-public-health/hirp/sofie-health,http_error,403,Forbidden,GET
 NZNEURO-031,New Zealand Health Survey (NZHS) - Adults 15+,https://minhealthnz.shinyapps.io/nz-health-survey-2024-25-annual-data-explorer/,http_error,404,Not Found,GET

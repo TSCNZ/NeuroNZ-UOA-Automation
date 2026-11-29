@@ -40,6 +40,8 @@ NZNEURO-004,review,public_text,Contains Verification pending text that should re
 NZNEURO-008,review,age_group,Recommended filter/enrichment field is blank
 NZNEURO-011,review,public_text,Contains Verification pending text that should remain internal unless approved
 pubmed:42751425,review,candidate,Neurological study focus requires review
+pubmed:42077063,review,candidate,Neurological study focus requires review
+pubmed:43080231,review,candidate,NZ study context not established in abstract
 pubmed:43056625,review,candidate,Neurological study focus requires review
 pubmed:43055646,review,candidate,Animal breed match does not establish NZ relevance
 pubmed:43026161,review,candidate,Neurological study focus requires review
@@ -48,12 +50,6 @@ pubmed:43060821,review,candidate,Neurological study focus requires review
 pubmed:43030795,review,candidate,Neurological study focus requires review
 pubmed:42984478,review,candidate,Neurological study focus requires review
 pubmed:42976894,review,candidate,Neurological study focus requires review
-pubmed:43041519,review,candidate,Neurological study focus requires review
-pubmed:43037983,review,candidate,Neurological study focus requires review
-pubmed:42566154,review,candidate,Neurological study focus requires review
-pubmed:42167006,review,candidate,Animal breed match does not establish NZ relevance
-pubmed:42946313,review,candidate,Neurological study focus requires review
-pubmed:42912972,review,candidate,Neurological study focus requires review
 ,review,candidate,Dataset source discovery failed: neurological: Expecting value: line 1 column 1 (char 0)
 ,review,candidate,Dataset source discovery failed: stroke: Expecting value: line 1 column 1 (char 0)
 ,review,candidate,Dataset source discovery failed: dementia: Expecting value: line 1 column 1 (char 0)
@@ -137,6 +133,11 @@ XG5EYQIA,review,metadata_taxonomy,condition_link_needs_review
 65DRYX68,review,metadata_taxonomy,condition_link_needs_review
 4CAPJL5I,review,metadata_taxonomy,condition_link_needs_review
 VSLYTTQ9,review,metadata_taxonomy,condition_link_needs_review
+DFBDEWBC,review,metadata_taxonomy,catalogue_relationship_needs_review
+XXANX4T2,review,metadata_taxonomy,catalogue_relationship_needs_review
+8PPPE9UZ,review,metadata_taxonomy,catalogue_relationship_needs_review
+2WWKXG9P,review,metadata_taxonomy,catalogue_relationship_needs_review
+BM2GKAXV,review,metadata_taxonomy,catalogue_relationship_needs_review
 TN8VWMHL,review,metadata_taxonomy,catalogue_relationship_needs_review
 C2E9AB5X,review,metadata_taxonomy,catalogue_relationship_needs_review
 XHJ9ICA2,review,metadata_taxonomy,catalogue_relationship_needs_review

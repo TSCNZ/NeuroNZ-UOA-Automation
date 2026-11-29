@@ -4445,6 +4445,416 @@
   ],
   "evidence": [
     {
+      "stable_id": "E063",
+      "zotero_key": "DFBDEWBC",
+      "zotero_version": 974,
+      "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
+      "summary": "Cytochrome (CYP) 2C19 polymorphisms affect the efficacy of clopidogrel. Rates of clopidogrel resistance are thought to be high in the New Zealand Māori population. We measured rates of clopidogrel resistance in two groups experiencing ischaemic stroke/TIA in Northland/Te Tai Tokerau: Māori patients and patients already taking clopidogrel ('clopidogrel failure').\nObservational study of existing clinical and demographic data from people seen in Northland hospitals between March 2025 and April 2026 with ischaemic stroke or TIA falling into two groups: Māori ethnicity or clopidogrel failure. Some patients were recorded in both groups. We collected data on CYP2C19 status to determine predicted response or resistance to clopidogrel.\nA total of 102 patient records were analysed: 71 in the Māori group and 43 in the clopidogrel failure group, with 12 patients in both groups. Median ages were 65 years and 73 years in the Māori and clopidogrel failure groups respectively, with 28/71 (39%) and 26/43 (61%) males, respectively. Among Māori patients, 30/71 (42%) had loss-of-function alleles (predicting intermediate to poor response to clopidogrel). Among those patients having an event while taking clopidogrel, 15/43 (35%) had loss-of-function alleles.\nIn this targeted but highly relevant population, resistance to clopidogrel is high. These patients are unlikely to experience benefit from clopidogrel following stroke/TIA. With the introduction of ticagrelor in New Zealand to treat high-risk TIA and minor stroke in clopidogrel-resistant patients, broader testing for CYP2C19 status is crucial to ensure the right treatment for the right patient.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/43101105/",
+      "doi": "10.1136/bmjno-2026-001775",
+      "pmid": "43101105",
+      "item_type": "journalArticle",
+      "date": "2026",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E063",
+        "PMID": "43101105",
+        "Source candidate ID": "pubmed:43101105",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/43101105/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "BMJ neurology open",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Gabriel",
+            "lastName": "Bickler"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nicole",
+            "lastName": "McGrath"
+          }
+        ],
+        "date": "2026",
+        "volume": "8",
+        "issue": "2",
+        "pages": "e001775",
+        "ISSN": "2632-6140",
+        "DOI": "10.1136/bmjno-2026-001775",
+        "journalAbbreviation": "BMJ Neurol Open",
+        "language": "eng",
+        "PMID": "43101105",
+        "PMCID": "PMC13810067",
+        "rights": "Copyright © Author(s) (or their employer(s)) 2026. Re-use permitted under CC BY-NC. No commercial re-use. See rights and permissions. Published by BMJ Group.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-11-29T23:26:00Z"
+      },
+      "date_added": "2026-11-29T23:26:17Z",
+      "date_modified": "2026-11-29T23:26:17Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E062",
+      "zotero_key": "XXANX4T2",
+      "zotero_version": 973,
+      "title": "Examining the Feasibility of a Co-designed Digital Health Platform for Preventing Stroke.",
+      "summary": "The Love Your Brain (LYB) digital health platform was developed to improve the knowledge of stroke risk factors and promote healthy behaviors to prevent stroke. We aimed to examine the feasibility and exploratory outcomes of the LYB digital health platform. A mixed methods feasibility evaluation was conducted. Individuals aged ≥ 18 years, with internet access and no history of stroke, were recruited through StrokeSafe programs across Australia. Participants were randomized (1:1:1) to a massive open online course (MOOC), a text message, or control, with stratification by age and sex. Primary outcomes included feasibility of trial procedures (recruitment, retention and data completeness), intervention fidelity, engagement, and acceptability of the digital platform. Exploratory outcomes comprised stroke knowledge and self-reported healthy behaviors assessed at baseline and 12-week follow-up. Qualitative data were obtained from interviews with purposively selected participants from each arm (n = 3), StrokeSafe presenters (n = 5), and free-text responses (n = 42) from the satisfaction survey. Quantitative descriptive statistics and qualitative thematic analysis were integrated using a weaving approach and presented visually through joint display tables. Between April and July 2024, 53 individuals were screened, of whom 43 (81.1%) were eligible and 31 (72.1% of eligible individuals) were randomized, representing 20.7% of the planned sample size. Retention at 12 weeks was 77.4% (24/31), with data completeness ranging from 71.0% to 77.4% across outcome measures. In the MOOC group, 6/9 (66.7%) participants initiated the intervention, of whom four completed all required modules (44.4% of those allocated to the MOOC group). Engagement with the MOOC was limited, with 71.4% of participants reporting that they stopped engaging with the course at some point during the intervention period. In the text message group, 247 SMS were sent as scheduled, with no delivery failures or opt-outs. Acceptability was generally positive overall, although responses were mixed among MOOC participants. Exploratory analyses suggested improvements in stroke knowledge among participants with follow-up data. Qualitative findings indicated that the trial procedures were straightforward; however, barriers to recruitment through StrokeSafe presentations were identified, including time limitations, recruitment materials that lacked emotional appeal, and challenges associated with digital enrollment, providing potential explanations for the recruitment shortfall. This feasibility study identified strengths and challenges in implementing the LYB digital health platform. Findings support refinement of recruitment procedures, participant engagement strategies, and intervention delivery processes before progression to a larger trial.Trial registration: Australian New Zealand Clinical Trials Registry: ACTRN12624000540516.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/43084028/",
+      "doi": "10.1007/s10935-026-00966-y",
+      "pmid": "43084028",
+      "item_type": "journalArticle",
+      "date": "2026-Nov-25",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E062",
+        "PMID": "43084028",
+        "Source candidate ID": "pubmed:43084028",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/43084028/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "Journal of prevention (2022)",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Aastha",
+            "lastName": "Gurung"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Seamus",
+            "lastName": "Barker"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Tara",
+            "lastName": "Purvis"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rachel E",
+            "lastName": "Climie"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rosanne",
+            "lastName": "Freak-Poli"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Catherine",
+            "lastName": "Burns"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Monique F",
+            "lastName": "Kilkenny"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Christine",
+            "lastName": "Farmer"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Brenda",
+            "lastName": "Booth"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Lachlan L",
+            "lastName": "Dalli"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Stephanie",
+            "lastName": "Ho"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Eleanor",
+            "lastName": "Horton"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Muideen T",
+            "lastName": "Olaiya"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Seana L",
+            "lastName": "Gall"
+          }
+        ],
+        "date": "2026-Nov-25",
+        "volume": "",
+        "issue": "",
+        "pages": "",
+        "ISSN": "2731-5541",
+        "DOI": "10.1007/s10935-026-00966-y",
+        "journalAbbreviation": "J Prev (2022)",
+        "language": "eng",
+        "PMID": "43084028",
+        "PMCID": "",
+        "rights": "© 2026. The Author(s).",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-11-29T23:26:00Z"
+      },
+      "date_added": "2026-11-29T23:26:15Z",
+      "date_modified": "2026-11-29T23:26:15Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E061",
+      "zotero_key": "8PPPE9UZ",
+      "zotero_version": 972,
+      "title": "The Effects of Stroke on Oral Function and Oral Health: A Qualitative Study.",
+      "summary": "Stroke is the leading cause of adult disability in Aotearoa New Zealand, often resulting in a range of physical and cognitive impairments. The impacts of stroke on oral function and oral health are not well understood from the survivors' perspective, yet the latter are crucial for overall wellbeing. This qualitative study explored the perceived impact of stroke on oral function (biting, chewing, and swallowing) and oral health through the narratives of stroke survivors.\nSemi-structured interviews were conducted with nine Aotearoa New Zealand-based stroke survivors who experienced an ischaemic or haemorrhagic stroke more than 6 months prior to the interviews. The interviews aimed to explore participants' experiences with oral function and oral health and access to oral care during stroke rehabilitation. Transcripts were analysed using inductive content analysis to identify key categories.\nFour main categories emerged: (1) challenges in oral care and oral function; (2) the need to improve health services support in post-stroke oral care; (3) barriers to accessing post-stroke oral care; (4) post-stroke oral adaptations and lifestyle changes. Participants experienced a range of challenges in oral function and oral health following stroke. Swallowing difficulties, weakened bite strength, oral sensory changes, and decreased and poor oral hygiene practices emerged as common occurrences. Participants of this study also highlighted the lack of oral health support during inpatient care, emphasising the need for improvement in this area.\nStroke impacts oral function and oral health of survivors, revealing gaps in oral health provision and follow-up in current healthcare settings.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/41979982/",
+      "doi": "10.1111/ger.70081",
+      "pmid": "41979982",
+      "item_type": "journalArticle",
+      "date": "2026-Dec",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E061",
+        "PMID": "41979982",
+        "Source candidate ID": "pubmed:41979982",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/41979982/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "Gerodontology",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Esther",
+            "lastName": "Cheong"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Daniela",
+            "lastName": "Aldabe"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nurul",
+            "lastName": "Thiyahuddin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Mauro",
+            "lastName": "Farella"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Carolina",
+            "lastName": "Loch"
+          }
+        ],
+        "date": "2026-Dec",
+        "volume": "43",
+        "issue": "4",
+        "pages": "813-822",
+        "ISSN": "1741-2358",
+        "DOI": "10.1111/ger.70081",
+        "journalAbbreviation": "Gerodontology",
+        "language": "eng",
+        "PMID": "41979982",
+        "PMCID": "PMC13792749",
+        "rights": "© 2026 The Author(s). Gerodontology published by Gerodontology Association and John Wiley & Sons Ltd.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-11-29T23:26:00Z"
+      },
+      "date_added": "2026-11-29T23:26:14Z",
+      "date_modified": "2026-11-29T23:26:14Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E060",
+      "zotero_key": "2WWKXG9P",
+      "zotero_version": 971,
+      "title": "Co-creation of APO: a mixed reality stroke rehabilitation application using a holistic indigenous model of health.",
+      "summary": "This project explores the use of mixed and augmented reality technologies in the development of a motivating stroke rehabilitation application that supports adherence and that is based on the indigenous Māori health model Te Whare Tapa Whā which incorporates taha tinana (physical health), taha wairua (spiritual health), taha whānau (family health), and taha hinengaro (mental health).\nWith expert stakeholder input and Māori design partners, we designed APO: a mixed reality, social, puzzle prototype application using a smartphone and tangible wooden blocks with digital photo overlays. We conducted co-creation sessions with seven people living with stroke who used the prototype and provided feedback.\nUsing reflexive thematic analysis based on both APO and existing rehabilitation practices, we conceptualise three themes: creative pursuits with physical aspects encourage regular paretic limb use, social interactions around shared media represent meaningful connections with friends, family and communities, and, routines of use, particularly through spacing out activities through the week, can help balance participants' feelings of exertion.\nBy using the insights from the co-creation study, we then refined the APO design to further support the multi-faceted aspects of rehabilitation and health for people living with stroke.\nTe whare tapa whā, a Māori Indigenous model of health used throughout Aotearoa New Zealand that includes social, mental, physical, and spiritual aspects, can be used in a rehabilitation technology co-design process to better understand for the lived experience of stroke.Stroke rehabilitation technologies can leverage creative pursuits which inspire and engage those living with stroke; sharing these through media technology connects them to family and communities, further supporting them.A mixed reality application with tangible components has potential to improve upper limb motor recovery, as well as supporting adherence and motivation through social, goal-setting, and reminder features.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42150177/",
+      "doi": "10.1080/09638288.2026.2664292",
+      "pmid": "42150177",
+      "item_type": "journalArticle",
+      "date": "2026-Dec",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E060",
+        "PMID": "42150177",
+        "Source candidate ID": "pubmed:42150177",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42150177/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "Disability and rehabilitation",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Maya",
+            "lastName": "Gibson"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Harry",
+            "lastName": "Jordan"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Danielle",
+            "lastName": "Lottridge"
+          }
+        ],
+        "date": "2026-Dec",
+        "volume": "48",
+        "issue": "24",
+        "pages": "7856-7877",
+        "ISSN": "1464-5165",
+        "DOI": "10.1080/09638288.2026.2664292",
+        "journalAbbreviation": "Disabil Rehabil",
+        "language": "eng",
+        "PMID": "42150177",
+        "PMCID": "",
+        "rights": "",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-11-29T23:26:00Z"
+      },
+      "date_added": "2026-11-29T23:26:13Z",
+      "date_modified": "2026-11-29T23:26:13Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E059",
+      "zotero_key": "BM2GKAXV",
+      "zotero_version": 970,
+      "title": "A Comparison of Medication Use for End-of-Life in Residents in Aged Residential Care Living With and Without Dementia.",
+      "summary": "The primary objectives of this study were to identify quantitative differences in the (1) prescribing and (2) administration of palliative medications in the last days of life in aged residential care (ARC) and to make comparisons between those living with and without dementia. A secondary objective was to evaluate any differences by specific medication classes and clinical factors that influenced medication use.\nThis retrospective observational study analysed routinely collected clinical and medication data from residents who died in ARC (one provider with multiple sites across New Zealand) from April 2023 to April 2024.\nIn total, 1617 residents died during the 12-month period, of whom 49% had dementia or undiagnosed major cognitive impairment (collectively called the 'dementia' group). Residents living with dementia were administered significantly fewer doses of medications in the last 14 days of life (mean 11.0 doses compared with 18.0 doses in the non-dementia group, p < 0.001). This was also seen in the last 2 days of life (5.4 doses compared with 6.5 doses, p < 0.001). The number of palliative medication classes prescribed was not significantly different between both groups.\nDespite previous research suggesting people living with dementia have a similar symptom burden when dying to those without dementia, this cognitively impaired cohort was administered fewer medications than those without dementia. Ongoing research is required to further explore ways to support people dying with dementia and to understand barriers to prescribing and administration of medications.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/43100087/",
+      "doi": "10.1111/ajag.70257",
+      "pmid": "43100087",
+      "item_type": "journalArticle",
+      "date": "2026-Dec",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-002",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E059",
+        "PMID": "43100087",
+        "Source candidate ID": "pubmed:43100087",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/43100087/",
+        "NeuroNZ Condition IDs": "NC-002"
+      },
+      "bibliography": {
+        "publicationTitle": "Australasian journal on ageing",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Rebekah",
+            "lastName": "Carey"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Carl",
+            "lastName": "Hanger"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Tim",
+            "lastName": "Wilkinson"
+          }
+        ],
+        "date": "2026-Dec",
+        "volume": "45",
+        "issue": "4",
+        "pages": "",
+        "ISSN": "1741-6612",
+        "DOI": "10.1111/ajag.70257",
+        "journalAbbreviation": "Australas J Ageing",
+        "language": "eng",
+        "PMID": "43100087",
+        "PMCID": "",
+        "rights": "© 2026 AJA Inc.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-11-29T23:26:00Z"
+      },
+      "date_added": "2026-11-29T23:26:12Z",
+      "date_modified": "2026-11-29T23:26:12Z",
+      "condition_ids": [
+        "NC-002"
+      ]
+    },
+    {
       "stable_id": "E053",
       "zotero_key": "TN8VWMHL",
       "zotero_version": 969,

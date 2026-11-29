@@ -18,6 +18,56 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
+    "candidate_id": "pubmed:42843495",
+    "title": "Preventing Fatal Stroke: The Hidden Survival Benefit of Left Atrial Appendage Occlusion in Cardiac Surgery.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "TN8VWMHL"
+    ],
+    "zotero_key": "TN8VWMHL",
+    "evidence_id": "E053",
+    "source_unavailable_fields": [
+      "issue",
+      "PMCID"
+    ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:43100087",
+    "title": "A Comparison of Medication Use for End-of-Life in Residents in Aged Residential Care Living With and Without Dementia.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-002",
+        "name": "Alzheimer's disease and other dementias",
+        "matched_term": "dementia",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E059",
+    "zotero_key": "BM2GKAXV",
+    "date_added": "2026-11-29T23:26:12Z",
+    "date_modified": "2026-11-29T23:26:12Z",
+    "zotero_version": 970,
+    "source_unavailable_fields": [
+      "pages",
+      "PMCID"
+    ]
+  },
+  {
     "candidate_id": "pubmed:42751425",
     "title": "Long-term outcomes of out-of-hospital cardiac arrest survivors in New Zealand: A prospective, longitudinal cohort study.",
     "collection_key": "XBQFC75N",
@@ -26,6 +76,90 @@
     "duplicate_zotero_keys": [],
     "status": "review",
     "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:42150177",
+    "title": "Co-creation of APO: a mixed reality stroke rehabilitation application using a holistic indigenous model of health.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E060",
+    "zotero_key": "2WWKXG9P",
+    "date_added": "2026-11-29T23:26:13Z",
+    "date_modified": "2026-11-29T23:26:13Z",
+    "zotero_version": 971,
+    "source_unavailable_fields": [
+      "PMCID",
+      "rights"
+    ]
+  },
+  {
+    "candidate_id": "pubmed:42077063",
+    "title": "Deploying Oral Health Therapists in Aged Residential Care in New Zealand: A Pilot Study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:41979982",
+    "title": "The Effects of Stroke on Oral Function and Oral Health: A Qualitative Study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E061",
+    "zotero_key": "8PPPE9UZ",
+    "date_added": "2026-11-29T23:26:14Z",
+    "date_modified": "2026-11-29T23:26:14Z",
+    "zotero_version": 972,
+    "source_unavailable_fields": []
+  },
+  {
+    "candidate_id": "pubmed:43084028",
+    "title": "Examining the Feasibility of a Co-designed Digital Health Platform for Preventing Stroke.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E062",
+    "zotero_key": "XXANX4T2",
+    "date_added": "2026-11-29T23:26:15Z",
+    "date_modified": "2026-11-29T23:26:15Z",
+    "zotero_version": 973,
+    "source_unavailable_fields": [
+      "volume",
+      "issue",
+      "pages",
+      "PMCID"
+    ]
   },
   {
     "candidate_id": "pubmed:42932852",
@@ -53,6 +187,23 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
+    "candidate_id": "pubmed:43080231",
+    "title": "Trajectories of remnant cholesterol and HbA1c-derived estimated triglyceride-glucose index and risk of dementia in people with type 2 diabetes: A 25-year population-based cohort study in New Zealand.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-002",
+        "name": "Alzheimer's disease and other dementias",
+        "matched_term": "dementia",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "NZ study context not established in abstract"
+  },
+  {
     "candidate_id": "pubmed:43066618",
     "title": "Estimating the incidence of stroke using national administrative health data: A validation study.",
     "collection_key": "XBQFC75N",
@@ -65,19 +216,41 @@
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E058",
+    "duplicate_zotero_keys": [
+      "C2E9AB5X"
+    ],
     "zotero_key": "C2E9AB5X",
-    "date_added": "2026-11-22T22:54:59Z",
-    "date_modified": "2026-11-22T22:54:59Z",
-    "zotero_version": 968,
+    "evidence_id": "E058",
     "source_unavailable_fields": [
       "volume",
       "issue",
       "pages",
       "PMCID"
-    ]
+    ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:43101105",
+    "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E063",
+    "zotero_key": "DFBDEWBC",
+    "date_added": "2026-11-29T23:26:17Z",
+    "date_modified": "2026-11-29T23:26:17Z",
+    "zotero_version": 974,
+    "source_unavailable_fields": []
   },
   {
     "candidate_id": "pubmed:43056625",
@@ -160,43 +333,6 @@
     "reason": "Neurological study focus requires review"
   },
   {
-    "candidate_id": "pubmed:43041519",
-    "title": "Structural and functional network changes following thalamotomy for focal dystonia: a multimodal MRI study.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-021",
-        "name": "Dystonia",
-        "matched_term": "Dystonia",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:43037983",
-    "title": "Sudden Deaths From Aneurysmal Subarachnoid Hemorrhage and Proximity to Neurosurgical Tertiary Care.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:42566154",
-    "title": "Impact of Psilocybin on Motor Function in Healthy Participants: A Phase 1, Randomised, Triple-Blind, Dose-Finding Study.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
     "candidate_id": "pubmed:42543877",
     "title": "Socioeconomic deprivation and dementia risk in New Zealand: A modelling study.",
     "collection_key": "XBQFC75N",
@@ -221,24 +357,26 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
-    "candidate_id": "pubmed:42167006",
-    "title": "Gradient intrafibrillar mineralized collagen scaffold promotes osteochondral regeneration by enhancing differentiation of SCRG1+ progenitor cells.",
+    "candidate_id": "pubmed:42704249",
+    "title": "A randomized controlled trial of a multimodality digital health intervention to aid the delivery of the modified ketogenic diet therapy for epilepsy: The Keto eCoach trial protocol.",
     "collection_key": "XBQFC75N",
-    "condition_matches": [],
+    "condition_matches": [
+      {
+        "condition_id": "NC-023",
+        "name": "Epilepsy",
+        "matched_term": "Epilepsy",
+        "basis": "explicit_title"
+      }
+    ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Animal breed match does not establish NZ relevance"
-  },
-  {
-    "candidate_id": "pubmed:42946313",
-    "title": "Methods for evaluating living guidelines: early guidance based on practical experience.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
+    "duplicate_zotero_keys": [
+      "F87ISJBS"
+    ],
+    "zotero_key": "F87ISJBS",
+    "evidence_id": "E047",
+    "source_unavailable_fields": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:42924637",
@@ -268,45 +406,6 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
-    "candidate_id": "pubmed:42912972",
-    "title": "Clinical profiles of ambulatory and non-ambulatory school-aged children and young people with cerebral palsy in Aotearoa New Zealand: implications for the health education interface.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-011",
-        "name": "Cerebral palsy",
-        "matched_term": "Cerebral palsy",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:42704249",
-    "title": "A randomized controlled trial of a multimodality digital health intervention to aid the delivery of the modified ketogenic diet therapy for epilepsy: The Keto eCoach trial protocol.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-023",
-        "name": "Epilepsy",
-        "matched_term": "Epilepsy",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "F87ISJBS"
-    ],
-    "zotero_key": "F87ISJBS",
-    "evidence_id": "E047",
-    "source_unavailable_fields": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
     "candidate_id": "pubmed:42881068",
     "title": "Changes in modifiable dementia risk factors and subjective cognitive decline in mid and later life.",
     "collection_key": "XBQFC75N",
@@ -331,38 +430,6 @@
     ],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:42843495",
-    "title": "Preventing Fatal Stroke: The Hidden Survival Benefit of Left Atrial Appendage Occlusion in Cardiac Surgery.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "Stroke",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "TN8VWMHL"
-    ],
-    "zotero_key": "TN8VWMHL",
-    "evidence_id": "E053",
-    "source_unavailable_fields": [
-      "issue",
-      "PMCID"
-    ],
-    "status": "metadata_updated_verified",
-    "changed_fields": [
-      "pages",
-      "volume"
-    ],
-    "previous_date_modified": "2026-10-14T09:01:20Z",
-    "date_added": "2026-10-11T21:09:31Z",
-    "date_modified": "2026-11-22T22:55:02Z",
-    "zotero_version": 969
   },
   {
     "candidate_id": "pubmed:42824915",
