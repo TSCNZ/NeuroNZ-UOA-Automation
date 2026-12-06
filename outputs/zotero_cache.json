@@ -4445,6 +4445,81 @@
   ],
   "evidence": [
     {
+      "stable_id": "E051",
+      "zotero_key": "W676JVMB",
+      "zotero_version": 975,
+      "title": "Proton Pump Inhibitor Co-prescription, Dabigatran Use, and Ischaemic Stroke or Transient Ischaemic Attack in Atrial Fibrillation: A Population-Based Case-Control Study.",
+      "summary": "Proton pump inhibitors (PPIs) reduce gastric acidity and lower dabigatran plasma concentrations, raising concern about a clinically relevant drug-drug interaction. We examined whether PPI co-prescription modified the association between dabigatran use and atrial fibrillation (AF)-associated ischaemic stroke (IS) or transient ischaemic attack (TIA).\nWe conducted a population-based case-control study of adults with AF in Auckland, New Zealand. Cases were patients with adjudicated IS/TIA between September 2020 and August 2021 identified from the fifth Auckland Regional Community Stroke Study, which uses multiple overlapping ascertainment sources and independent clinical adjudication. Controls were patients with AF from the same source population who remained free of IS/TIA during the surveillance period, sampled from the Ministry of Health National Minimum Dataset. Individual-level demographics, comorbidities and medication exposures were obtained from electronic clinical records and dispensing data. Multivariable logistic regression included dabigatran use, PPI use and their interaction term, with adjustment for pre-specified clinical covariates.\nThe analytic sample comprised 300 IS/TIA cases and 1,608 controls. Dabigatran use was associated with lower odds of IS/TIA (adjusted odds ratio [aOR] 0.36 [95%CI 0.24-0.53]). PPI use was associated with higher odds of IS/TIA (aOR 1.55 [95%CI 1.08-2.24]), but this association is likely subject to residual confounding and should not be interpreted as causal. The dabigatran × PPI interaction was not statistically significant (aOR 0.98 [95%CI 0.57-1.69]; p = 0.94).\nWe found no evidence of a large dabigatran-specific interaction with PPI co-prescription. These findings do not support a major clinically important attenuation of dabigatran's association with lower odds of AF-associated IS/TIA, although modest effect modification cannot be excluded. Generalisability to lower-risk primary-care AF populations and healthcare systems with different patient characteristics may be limited.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42829417/",
+      "doi": "10.1007/s40261-026-01600-9",
+      "pmid": "42829417",
+      "item_type": "journalArticle",
+      "date": "2026-Oct-03",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E051",
+        "PMID": "42829417",
+        "Source candidate ID": "pubmed:42829417",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42829417/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "Clinical drug investigation",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Karim M",
+            "lastName": "Mahawish"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Valery",
+            "lastName": "Feigin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Harvey",
+            "lastName": "White"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rita",
+            "lastName": "Krishnamurthi"
+          }
+        ],
+        "date": "2026-Oct-03",
+        "volume": "46",
+        "issue": "12",
+        "pages": "1435-1444",
+        "ISSN": "1179-1918",
+        "DOI": "10.1007/s40261-026-01600-9",
+        "journalAbbreviation": "Clin Drug Investig",
+        "language": "eng",
+        "PMID": "42829417",
+        "PMCID": "PMC13830374",
+        "rights": "© 2026. The Author(s).",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-10-04T20:34:39Z"
+      },
+      "date_added": "2026-10-04T20:34:49Z",
+      "date_modified": "2026-12-06T23:42:19Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
       "stable_id": "E063",
       "zotero_key": "DFBDEWBC",
       "zotero_version": 974,
@@ -5645,81 +5720,6 @@
       },
       "date_added": "2026-10-04T20:34:50Z",
       "date_modified": "2026-10-14T09:01:19Z",
-      "condition_ids": [
-        "NC-072"
-      ]
-    },
-    {
-      "stable_id": "E051",
-      "zotero_key": "W676JVMB",
-      "zotero_version": 950,
-      "title": "Proton Pump Inhibitor Co-prescription, Dabigatran Use, and Ischaemic Stroke or Transient Ischaemic Attack in Atrial Fibrillation: A Population-Based Case-Control Study.",
-      "summary": "Proton pump inhibitors (PPIs) reduce gastric acidity and lower dabigatran plasma concentrations, raising concern about a clinically relevant drug-drug interaction. We examined whether PPI co-prescription modified the association between dabigatran use and atrial fibrillation (AF)-associated ischaemic stroke (IS) or transient ischaemic attack (TIA).\nWe conducted a population-based case-control study of adults with AF in Auckland, New Zealand. Cases were patients with adjudicated IS/TIA between September 2020 and August 2021 identified from the fifth Auckland Regional Community Stroke Study, which uses multiple overlapping ascertainment sources and independent clinical adjudication. Controls were patients with AF from the same source population who remained free of IS/TIA during the surveillance period, sampled from the Ministry of Health National Minimum Dataset. Individual-level demographics, comorbidities and medication exposures were obtained from electronic clinical records and dispensing data. Multivariable logistic regression included dabigatran use, PPI use and their interaction term, with adjustment for pre-specified clinical covariates.\nThe analytic sample comprised 300 IS/TIA cases and 1,608 controls. Dabigatran use was associated with lower odds of IS/TIA (adjusted odds ratio [aOR] 0.36 [95%CI 0.24-0.53]). PPI use was associated with higher odds of IS/TIA (aOR 1.55 [95%CI 1.08-2.24]), but this association is likely subject to residual confounding and should not be interpreted as causal. The dabigatran × PPI interaction was not statistically significant (aOR 0.98 [95%CI 0.57-1.69]; p = 0.94).\nWe found no evidence of a large dabigatran-specific interaction with PPI co-prescription. These findings do not support a major clinically important attenuation of dabigatran's association with lower odds of AF-associated IS/TIA, although modest effect modification cannot be excluded. Generalisability to lower-risk primary-care AF populations and healthcare systems with different patient characteristics may be limited.",
-      "source_organisation": "",
-      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42829417/",
-      "doi": "10.1007/s40261-026-01600-9",
-      "pmid": "42829417",
-      "item_type": "journalArticle",
-      "date": "2026-Oct-03",
-      "tags": [
-        "category:Journal Article",
-        "nzneuro:condition:NC-072",
-        "nzneuro:phase2",
-        "source-type:Journal Articles",
-        "source:pubmed",
-        "type:evidence",
-        "type:publication"
-      ],
-      "extra": {
-        "NeuroNZ Evidence ID": "E051",
-        "PMID": "42829417",
-        "Source candidate ID": "pubmed:42829417",
-        "Source category": "Published research",
-        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
-        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
-        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42829417/",
-        "NeuroNZ Condition IDs": "NC-072"
-      },
-      "bibliography": {
-        "publicationTitle": "Clinical drug investigation",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Karim M",
-            "lastName": "Mahawish"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Valery",
-            "lastName": "Feigin"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Harvey",
-            "lastName": "White"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Rita",
-            "lastName": "Krishnamurthi"
-          }
-        ],
-        "date": "2026-Oct-03",
-        "volume": "",
-        "issue": "",
-        "pages": "",
-        "ISSN": "1179-1918",
-        "DOI": "10.1007/s40261-026-01600-9",
-        "journalAbbreviation": "Clin Drug Investig",
-        "language": "eng",
-        "PMID": "42829417",
-        "PMCID": "",
-        "rights": "© 2026. The Author(s).",
-        "libraryCatalog": "PubMed",
-        "accessDate": "2026-10-04T20:34:39Z"
-      },
-      "date_added": "2026-10-04T20:34:49Z",
-      "date_modified": "2026-10-14T09:01:18Z",
       "condition_ids": [
         "NC-072"
       ]

@@ -1,15 +1,15 @@
 {
-  "started_at": "2026-11-29T23:25:42.104675+00:00",
+  "started_at": "2026-12-06T23:41:49.373913+00:00",
   "status": "completed_with_review",
-  "github_run_id": "46323254352",
+  "github_run_id": "47717733138",
   "unresolved_gap_records": 283,
-  "finished_at": "2026-11-29T23:28:09.401230+00:00",
+  "finished_at": "2026-12-06T23:44:12.190191+00:00",
   "mode": "validated_evidence_import",
   "zotero_updates": {
-    "created_verified": 5,
-    "metadata_updated_verified": 0,
-    "duplicates": 18,
-    "review": 15,
+    "created_verified": 0,
+    "metadata_updated_verified": 1,
+    "duplicates": 22,
+    "review": 14,
     "manifest": "outputs/zotero_update_manifest.json"
   },
   "zotero_library_type": "groups",
@@ -52,9 +52,9 @@
   "quality": {
     "blocker_count": 2,
     "review_count": 38,
-    "review_queue_count": 338,
+    "review_queue_count": 337,
     "source_monitor_count": 18,
-    "candidate_record_count": 38,
+    "candidate_record_count": 37,
     "catalogue_link_checks": 79
   },
   "outputs": [

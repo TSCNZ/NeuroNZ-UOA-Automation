@@ -960,6 +960,26 @@
     "date_modified": "2026-10-14T08:50:25Z"
   },
   {
+    "zotero_key": "W676JVMB",
+    "kind": "evidence",
+    "title": "Proton Pump Inhibitor Co-prescription, Dabigatran Use, and Ischaemic Stroke or Transient Ischaemic Attack in Atrial Fibrillation: A Population-Based Case-Control Study.",
+    "condition_ids": [
+      "NC-072"
+    ],
+    "suggested_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "gaps": [
+      "catalogue_relationship_needs_review"
+    ],
+    "date_modified": "2026-12-06T23:42:19Z"
+  },
+  {
     "zotero_key": "DFBDEWBC",
     "kind": "evidence",
     "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
@@ -1218,26 +1238,6 @@
       "catalogue_relationship_needs_review"
     ],
     "date_modified": "2026-10-14T09:01:19Z"
-  },
-  {
-    "zotero_key": "W676JVMB",
-    "kind": "evidence",
-    "title": "Proton Pump Inhibitor Co-prescription, Dabigatran Use, and Ischaemic Stroke or Transient Ischaemic Attack in Atrial Fibrillation: A Population-Based Case-Control Study.",
-    "condition_ids": [
-      "NC-072"
-    ],
-    "suggested_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "Stroke",
-        "basis": "explicit_title"
-      }
-    ],
-    "gaps": [
-      "catalogue_relationship_needs_review"
-    ],
-    "date_modified": "2026-10-14T09:01:18Z"
   },
   {
     "zotero_key": "59CVR6FA",

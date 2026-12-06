@@ -55,17 +55,48 @@
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E059",
+    "duplicate_zotero_keys": [
+      "BM2GKAXV"
+    ],
     "zotero_key": "BM2GKAXV",
-    "date_added": "2026-11-29T23:26:12Z",
-    "date_modified": "2026-11-29T23:26:12Z",
-    "zotero_version": 970,
+    "evidence_id": "E059",
     "source_unavailable_fields": [
       "pages",
       "PMCID"
-    ]
+    ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:42829417",
+    "title": "Proton Pump Inhibitor Co-prescription, Dabigatran Use, and Ischaemic Stroke or Transient Ischaemic Attack in Atrial Fibrillation: A Population-Based Case-Control Study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "W676JVMB"
+    ],
+    "zotero_key": "W676JVMB",
+    "evidence_id": "E051",
+    "source_unavailable_fields": [],
+    "status": "metadata_updated_verified",
+    "changed_fields": [
+      "PMCID",
+      "issue",
+      "pages",
+      "volume"
+    ],
+    "previous_date_modified": "2026-10-14T09:01:18Z",
+    "date_added": "2026-10-04T20:34:49Z",
+    "date_modified": "2026-12-06T23:42:19Z",
+    "zotero_version": 975
   },
   {
     "candidate_id": "pubmed:42751425",
@@ -90,17 +121,17 @@
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E060",
+    "duplicate_zotero_keys": [
+      "2WWKXG9P"
+    ],
     "zotero_key": "2WWKXG9P",
-    "date_added": "2026-11-29T23:26:13Z",
-    "date_modified": "2026-11-29T23:26:13Z",
-    "zotero_version": 971,
+    "evidence_id": "E060",
     "source_unavailable_fields": [
       "PMCID",
       "rights"
-    ]
+    ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:42077063",
@@ -125,14 +156,14 @@
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E061",
+    "duplicate_zotero_keys": [
+      "8PPPE9UZ"
+    ],
     "zotero_key": "8PPPE9UZ",
-    "date_added": "2026-11-29T23:26:14Z",
-    "date_modified": "2026-11-29T23:26:14Z",
-    "zotero_version": 972,
-    "source_unavailable_fields": []
+    "evidence_id": "E061",
+    "source_unavailable_fields": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:43084028",
@@ -147,19 +178,19 @@
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E062",
+    "duplicate_zotero_keys": [
+      "XXANX4T2"
+    ],
     "zotero_key": "XXANX4T2",
-    "date_added": "2026-11-29T23:26:15Z",
-    "date_modified": "2026-11-29T23:26:15Z",
-    "zotero_version": 973,
+    "evidence_id": "E062",
     "source_unavailable_fields": [
       "volume",
       "issue",
       "pages",
       "PMCID"
-    ]
+    ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:42932852",
@@ -243,14 +274,14 @@
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E063",
+    "duplicate_zotero_keys": [
+      "DFBDEWBC"
+    ],
     "zotero_key": "DFBDEWBC",
-    "date_added": "2026-11-29T23:26:17Z",
-    "date_modified": "2026-11-29T23:26:17Z",
-    "zotero_version": 974,
-    "source_unavailable_fields": []
+    "evidence_id": "E063",
+    "source_unavailable_fields": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:43056625",
@@ -315,16 +346,6 @@
   {
     "candidate_id": "pubmed:42984478",
     "title": "Mā te kimi ka kite, Mā te kite ka mōhio, Mā te mōhio ka Mārama Seek and discover, discover and know, know and become enlightened.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:42976894",
-    "title": "Presentation, management, and outcomes of ectopic Cushing syndrome: an international, multicentre, retrospective, cohort study.",
     "collection_key": "XBQFC75N",
     "condition_matches": [],
     "relationship_status": "catalogue linkage pending review",
@@ -450,33 +471,6 @@
     "zotero_key": "5KS2YET7",
     "evidence_id": "E052",
     "source_unavailable_fields": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:42829417",
-    "title": "Proton Pump Inhibitor Co-prescription, Dabigatran Use, and Ischaemic Stroke or Transient Ischaemic Attack in Atrial Fibrillation: A Population-Based Case-Control Study.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "Stroke",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "W676JVMB"
-    ],
-    "zotero_key": "W676JVMB",
-    "evidence_id": "E051",
-    "source_unavailable_fields": [
-      "volume",
-      "issue",
-      "pages",
-      "PMCID"
-    ],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
