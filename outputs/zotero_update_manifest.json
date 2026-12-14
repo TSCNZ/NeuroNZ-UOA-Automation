@@ -1,5 +1,15 @@
 [
   {
+    "candidate_id": "pubmed:43152003",
+    "title": "Targeted resuscitation in potential organ donors (TRIPOD) - Perceptions of resuscitation in potential organ donors: A survey of Australian and New Zealand ICU clinicians.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
     "candidate_id": "pubmed:41793278",
     "title": "Speech-language pathology services for acquired communication disorders among indigenous peoples: A systematic review.",
     "collection_key": "XBQFC75N",
@@ -41,6 +51,36 @@
     ],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:43181332",
+    "title": "Dysphagia patterns in patients with lateral medullary infarct: a retrospective observational study using multi-scale fibreoptic endoscopic evaluation of swallowing.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43160705",
+    "title": "FEES Safety, Efficiency, and Timing Normative Reference Values in Community-Dwelling Older Adults.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:43175405",
+    "title": "Impact of Mesenchymal Stromal Cells on Fatty Infiltration in a Rabbit Model of Massive Rotator Cuff Tear.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Animal breed match does not establish NZ relevance"
   },
   {
     "candidate_id": "pubmed:43100087",
@@ -86,17 +126,8 @@
     "zotero_key": "W676JVMB",
     "evidence_id": "E051",
     "source_unavailable_fields": [],
-    "status": "metadata_updated_verified",
-    "changed_fields": [
-      "PMCID",
-      "issue",
-      "pages",
-      "volume"
-    ],
-    "previous_date_modified": "2026-10-14T09:01:18Z",
-    "date_added": "2026-10-04T20:34:49Z",
-    "date_modified": "2026-12-06T23:42:19Z",
-    "zotero_version": 975
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:42751425",
@@ -304,48 +335,8 @@
     "reason": "Animal breed match does not establish NZ relevance"
   },
   {
-    "candidate_id": "pubmed:43026161",
-    "title": "Does the adult divisional clinical examination still reflect how physicians practise? A qualitative study of Royal Australasian College of Physicians Fellows' and trainees' perceptions.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:43047943",
-    "title": "Spinal toxoplasmosis presents as myelitis in a patient with systemic lupus erythematosus and immunosuppression: a case report.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:43060821",
-    "title": "Short-, medium- and long-term sequelae following COVID-19 infection: a network cohort study across multiple Asia-Pacific regions.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:43030795",
-    "title": "The Epidemiology of Syringomyelia and Associated Conditions: A Literature Review.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:42984478",
-    "title": "Mā te kimi ka kite, Mā te kite ka mōhio, Mā te mōhio ka Mārama Seek and discover, discover and know, know and become enlightened.",
+    "candidate_id": "pubmed:43168725",
+    "title": "Combined 5-year trajectories of remnant cholesterol and HbA1c-derived estimated TyG index on risk of CVD and heart failure among New Zealanders with T2D.",
     "collection_key": "XBQFC75N",
     "condition_matches": [],
     "relationship_status": "catalogue linkage pending review",

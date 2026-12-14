@@ -39,16 +39,16 @@ NZNEURO-003,review,public_text,Contains Verification pending text that should re
 NZNEURO-004,review,public_text,Contains Verification pending text that should remain internal unless approved
 NZNEURO-008,review,age_group,Recommended filter/enrichment field is blank
 NZNEURO-011,review,public_text,Contains Verification pending text that should remain internal unless approved
+pubmed:43152003,review,candidate,Neurological study focus requires review
+pubmed:43181332,review,candidate,Neurological study focus requires review
+pubmed:43160705,review,candidate,Neurological study focus requires review
+pubmed:43175405,review,candidate,Animal breed match does not establish NZ relevance
 pubmed:42751425,review,candidate,Neurological study focus requires review
 pubmed:42077063,review,candidate,Neurological study focus requires review
 pubmed:43080231,review,candidate,NZ study context not established in abstract
 pubmed:43056625,review,candidate,Neurological study focus requires review
 pubmed:43055646,review,candidate,Animal breed match does not establish NZ relevance
-pubmed:43026161,review,candidate,Neurological study focus requires review
-pubmed:43047943,review,candidate,Neurological study focus requires review
-pubmed:43060821,review,candidate,Neurological study focus requires review
-pubmed:43030795,review,candidate,Neurological study focus requires review
-pubmed:42984478,review,candidate,Neurological study focus requires review
+pubmed:43168725,review,candidate,Neurological study focus requires review
 ,review,candidate,Dataset source discovery failed: neurological: Expecting value: line 1 column 1 (char 0)
 ,review,candidate,Dataset source discovery failed: stroke: Expecting value: line 1 column 1 (char 0)
 ,review,candidate,Dataset source discovery failed: dementia: Expecting value: line 1 column 1 (char 0)
