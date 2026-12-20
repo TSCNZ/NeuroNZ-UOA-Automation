@@ -10,6 +10,16 @@
     "reason": "Neurological study focus requires review"
   },
   {
+    "candidate_id": "pubmed:42976894",
+    "title": "Presentation, management, and outcomes of ectopic Cushing syndrome: an international, multicentre, retrospective, cohort study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
+  },
+  {
     "candidate_id": "pubmed:41793278",
     "title": "Speech-language pathology services for acquired communication disorders among indigenous peoples: A systematic review.",
     "collection_key": "XBQFC75N",
@@ -53,6 +63,38 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
+    "candidate_id": "pubmed:42697710",
+    "title": "Neurodevelopmental impairment and morbidity patterns across two epochs among extremely preterm infant survivors in Australia and New Zealand.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-058",
+        "name": "Neurological complications due to preterm birth",
+        "matched_term": "preterm",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "59CVR6FA"
+    ],
+    "zotero_key": "59CVR6FA",
+    "evidence_id": "E049",
+    "source_unavailable_fields": [
+      "PMCID"
+    ],
+    "status": "metadata_updated_verified",
+    "changed_fields": [
+      "issue",
+      "pages",
+      "volume"
+    ],
+    "previous_date_modified": "2026-10-14T09:01:17Z",
+    "date_added": "2026-10-01T23:39:35Z",
+    "date_modified": "2026-12-20T20:52:04Z",
+    "zotero_version": 976
+  },
+  {
     "candidate_id": "pubmed:43181332",
     "title": "Dysphagia patterns in patients with lateral medullary infarct: a retrospective observational study using multi-scale fibreoptic endoscopic evaluation of swallowing.",
     "collection_key": "XBQFC75N",
@@ -81,6 +123,64 @@
     "duplicate_zotero_keys": [],
     "status": "review",
     "reason": "Animal breed match does not establish NZ relevance"
+  },
+  {
+    "candidate_id": "pubmed:43211095",
+    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-002",
+        "name": "Alzheimer's disease and other dementias",
+        "matched_term": "dementia",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E064",
+    "zotero_key": "X57TCB6H",
+    "date_added": "2026-12-20T20:52:04Z",
+    "date_modified": "2026-12-20T20:52:04Z",
+    "zotero_version": 977,
+    "source_unavailable_fields": [
+      "pages"
+    ]
+  },
+  {
+    "candidate_id": "pubmed:43210473",
+    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-002",
+        "name": "Alzheimer's disease and other dementias",
+        "matched_term": "dementia",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:43210052",
+    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-002",
+        "name": "Alzheimer's disease and other dementias",
+        "matched_term": "dementia",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:43100087",
@@ -138,6 +238,37 @@
     "duplicate_zotero_keys": [],
     "status": "review",
     "reason": "Neurological study focus requires review"
+  },
+  {
+    "candidate_id": "pubmed:42704410",
+    "title": "Dabigatran use and cerebrovascular event risk across body mass index in atrial fibrillation: a real-world nested case-control study.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "cerebrovascular",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "Y5IS5BVH"
+    ],
+    "zotero_key": "Y5IS5BVH",
+    "evidence_id": "E046",
+    "source_unavailable_fields": [],
+    "status": "metadata_updated_verified",
+    "changed_fields": [
+      "PMCID",
+      "issue",
+      "pages",
+      "volume"
+    ],
+    "previous_date_modified": "2026-10-14T09:01:15Z",
+    "date_added": "2026-10-01T23:39:33Z",
+    "date_modified": "2026-12-20T20:52:06Z",
+    "zotero_version": 978
   },
   {
     "candidate_id": "pubmed:42150177",
@@ -249,21 +380,26 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
-    "candidate_id": "pubmed:43080231",
-    "title": "Trajectories of remnant cholesterol and HbA1c-derived estimated triglyceride-glucose index and risk of dementia in people with type 2 diabetes: A 25-year population-based cohort study in New Zealand.",
+    "candidate_id": "pubmed:43101105",
+    "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
     "collection_key": "XBQFC75N",
     "condition_matches": [
       {
-        "condition_id": "NC-002",
-        "name": "Alzheimer's disease and other dementias",
-        "matched_term": "dementia",
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
         "basis": "explicit_title"
       }
     ],
     "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "NZ study context not established in abstract"
+    "duplicate_zotero_keys": [
+      "DFBDEWBC"
+    ],
+    "zotero_key": "DFBDEWBC",
+    "evidence_id": "E063",
+    "source_unavailable_fields": [],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:43066618",
@@ -291,58 +427,6 @@
     ],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:43101105",
-    "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "Stroke",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "DFBDEWBC"
-    ],
-    "zotero_key": "DFBDEWBC",
-    "evidence_id": "E063",
-    "source_unavailable_fields": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:43056625",
-    "title": "Benchmarking heart failure care: the ANZACS-QI Heart Failure Registry Pilot implementation and results (ANZACS-QI 86).",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
-  },
-  {
-    "candidate_id": "pubmed:43055646",
-    "title": "Preliminary Evaluation of the Local Tissue Response, Biocompatibility, and Dural Repair of sFilm-FS, a Novel Bioabsorbable Fibrin Sealant, in a Rabbit Dural Defect Model.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Animal breed match does not establish NZ relevance"
-  },
-  {
-    "candidate_id": "pubmed:43168725",
-    "title": "Combined 5-year trajectories of remnant cholesterol and HbA1c-derived estimated TyG index on risk of CVD and heart failure among New Zealanders with T2D.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "review",
-    "reason": "Neurological study focus requires review"
   },
   {
     "candidate_id": "pubmed:42543877",
@@ -466,33 +550,6 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
-    "candidate_id": "pubmed:42697710",
-    "title": "Neurodevelopmental impairment and morbidity patterns across two epochs among extremely preterm infant survivors in Australia and New Zealand.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-058",
-        "name": "Neurological complications due to preterm birth",
-        "matched_term": "preterm",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "59CVR6FA"
-    ],
-    "zotero_key": "59CVR6FA",
-    "evidence_id": "E049",
-    "source_unavailable_fields": [
-      "volume",
-      "issue",
-      "pages",
-      "PMCID"
-    ],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
     "candidate_id": "pubmed:42707892",
     "title": "Australian Paediatric Acute Code Stroke study: study protocol for a quasi-experimental trial measuring the impact of Code Stroke protocols on time to diagnosis and access to reperfusion therapies.",
     "collection_key": "XBQFC75N",
@@ -537,33 +594,6 @@
       "issue",
       "PMCID",
       "rights"
-    ],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:42704410",
-    "title": "Dabigatran use and cerebrovascular event risk across body mass index in atrial fibrillation: a real-world nested case-control study.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-072",
-        "name": "Stroke",
-        "matched_term": "cerebrovascular",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "Y5IS5BVH"
-    ],
-    "zotero_key": "Y5IS5BVH",
-    "evidence_id": "E046",
-    "source_unavailable_fields": [
-      "volume",
-      "issue",
-      "pages",
-      "PMCID"
     ],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"

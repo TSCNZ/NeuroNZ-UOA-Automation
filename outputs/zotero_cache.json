@@ -4445,6 +4445,315 @@
   ],
   "evidence": [
     {
+      "stable_id": "E046",
+      "zotero_key": "Y5IS5BVH",
+      "zotero_version": 978,
+      "title": "Dabigatran use and cerebrovascular event risk across body mass index in atrial fibrillation: a real-world nested case-control study.",
+      "summary": "Dabigatran is widely used for stroke prevention in atrial fibrillation (AF), but concerns remain regarding its effectiveness in patients with Class III obesity ( BMI ≥40 kg/m2.) We evaluated the association between dabigatran use in patients with AF and ischaemic stroke (IS) or transient ischaemic attack (TIA) across body mass index (BMI) categories in a multiethnic New Zealand population. In this retrospective nested case-control study, cases with incident IS/TIA were identified from the fifth Auckland Regional Community Stroke Study (1st September 2020-31st August 2021), and event-free controls were randomly selected from the National Minimum Dataset. Multivariable logistic regression was used to estimate adjusted odds ratios (aORs) for IS/TIA, and effect modification by BMI catergory (< 30, 30-39.9, ≥40 kg/m2) was assessed using an interaction term. Among 1,854 patients with AF (295 cases, 1,559 controls), dabigatran use was associated with lower odds of IS/TIA (adjusted odds ratio [aOR] 0.50, 95% CI 0.38-0.68). After multivariable adjustment, BMI was not independently associated with IS/TIA risk. The association between dabigatran use and lower IS/TIA risk was similar in patients with BMI <30 and 30-39.9 kg/m2, but the point estimate shifted towards the null in patients with BMI ≥40 kg/m2 and was imprecise. There was no statistical evidence of effect modification by BMI (p-interaction=0.49), although clinically important attenuation in Class III obesity could not be excluded. In this real-world nested case-control study, there was no clear statistical evidence of BMI-related effect modification; however, the study had limited power in patients with BMI ≥40 kg/m2, and clinically important attenuation, including the possibility of no reduction in IS/TIA odds with dabigatran use in Class III obesity cannot be excluded.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42704410/",
+      "doi": "10.1007/s11239-026-03394-1",
+      "pmid": "42704410",
+      "item_type": "journalArticle",
+      "date": "2026-Sep-07",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E046",
+        "PMID": "42704410",
+        "Source candidate ID": "pubmed:42704410",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42704410/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "Journal of thrombosis and thrombolysis",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Karim M",
+            "lastName": "Mahawish"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Valery",
+            "lastName": "Feigin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "P Alan",
+            "lastName": "Barber"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Derrick A",
+            "lastName": "Bennett"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rita",
+            "lastName": "Krishnamurthi"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Harvey D",
+            "lastName": "White"
+          }
+        ],
+        "date": "2026-Sep-07",
+        "volume": "59",
+        "issue": "8",
+        "pages": "2872-2881",
+        "ISSN": "1573-742X",
+        "DOI": "10.1007/s11239-026-03394-1",
+        "journalAbbreviation": "J Thromb Thrombolysis",
+        "language": "eng",
+        "PMID": "42704410",
+        "PMCID": "PMC13877701",
+        "rights": "© 2026. The Author(s).",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-10-02T02:37:57Z"
+      },
+      "date_added": "2026-10-01T23:39:33Z",
+      "date_modified": "2026-12-20T20:52:06Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E064",
+      "zotero_key": "X57TCB6H",
+      "zotero_version": 977,
+      "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
+      "summary": "People living with dementia frequently experience sleep disturbances, and their informal caregivers are also at high risk of poor sleep. Few sleep interventions consider the unique sleep interplay and challenges within caregiver-care-recipient dyads. This study evaluated the feasibility and preliminary efficacy of a multimodal intervention to address sleep disturbances in dyads of people living with dementia and their caregivers in Australia and New Zealand.\nCommunity-dwelling dyads (caregivers Pittsburgh Sleep Quality Index (PSQI) score >4, providing care >3 nights/week) were recruited via social media and dementia support services. Eligible dyads completed the Dementia, Sleep and Wellbeing Program, a six-week online sleep intervention, co-developed with people with lived experience. The program included group-based and personalised sessions, combining Cognitive Behavioural Therapy for Insomnia, mindfulness, physical activity, and light, delivered by psychologists. Feasibility was evaluated by attrition, attendance and satisfaction. Sleep (PSQI, Insomnia Severity Index, PROMIS Sleep-Related Impairment-8a) and wellbeing (Depression Anxiety Stress Scale-21, Quality of Life in Alzheimer's Disease) were assessed at baseline, post-program and 10-week follow-up. Feasibility outcomes were summarised using descriptive statistics; sleep and wellbeing outcomes were analysed using linear mixed models.\nTwenty-three dyads enrolled in the study. Four dyads withdrew before the program, and one dyad withdrew during, resulting in 18 dyads completing the study (Mage = 67.34±10.76 years). All caregivers attended at least three of the six sessions, with seven caregivers attending all sessions. Dyads reported high satisfaction with the program. For caregivers, significant reductions were observed in insomnia symptoms post-program (p = .003, Cohen's d = -1.05) and follow-up (p < .001, d = -1.97; Figure 1), and improvements in sleep quality at follow-up (p < .001, d = -1.69). For people living with dementia, reductions in insomnia severity (p = .003, d = -0.96, Figure 2), sleep-related impairment (p = .048, d = -0.69), depression (p = .002, d = -1.23) and stress (p = .005, d = -1.11) were observed post-program, and quality of life at follow-up (p = .01, d = 0.71; Figure 3).\nThese findings support multimodal, dyadic approaches to address sleep disturbances among community-dwelling people with dementia and their caregivers, demonstrating high engagement and satisfaction, and early indications of improved sleep and wellbeing. Results highlight the potential efficacy of digital interventions to improve sleep and quality of life in this population.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/43211095/",
+      "doi": "10.1002/alz71968_007306",
+      "pmid": "43211095",
+      "item_type": "journalArticle",
+      "date": "2026-Dec",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-002",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E064",
+        "PMID": "43211095",
+        "Source candidate ID": "pubmed:43211095",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/43211095/",
+        "NeuroNZ Condition IDs": "NC-002"
+      },
+      "bibliography": {
+        "publicationTitle": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Melinda L",
+            "lastName": "Jackson"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sumedha",
+            "lastName": "Verma"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Aimee",
+            "lastName": "Brown"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Eleni",
+            "lastName": "Kavaliotis"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Prerna",
+            "lastName": "Varma"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jingling",
+            "lastName": "Huang"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rosemary",
+            "lastName": "Gibson"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ly",
+            "lastName": "Nguyen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Bei",
+            "lastName": "Bei"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Tom",
+            "lastName": "Valenta"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ann",
+            "lastName": "Pietsch"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Marina",
+            "lastName": "Cavuoto"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Michael",
+            "lastName": "Woodward"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Susan",
+            "lastName": "McCurry"
+          }
+        ],
+        "date": "2026-Dec",
+        "volume": "22 Suppl 4",
+        "issue": "Suppl 4",
+        "pages": "",
+        "ISSN": "1552-5279",
+        "DOI": "10.1002/alz71968_007306",
+        "journalAbbreviation": "Alzheimers Dement",
+        "language": "eng",
+        "PMID": "43211095",
+        "PMCID": "PMC13883700",
+        "rights": "© 2026 The Alzheimer's Association. Alzheimer's & Dementia published by Wiley Periodicals LLC on behalf of Alzheimer's Association.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-12-20T20:51:56Z"
+      },
+      "date_added": "2026-12-20T20:52:04Z",
+      "date_modified": "2026-12-20T20:52:04Z",
+      "condition_ids": [
+        "NC-002"
+      ]
+    },
+    {
+      "stable_id": "E049",
+      "zotero_key": "59CVR6FA",
+      "zotero_version": 976,
+      "title": "Neurodevelopmental impairment and morbidity patterns across two epochs among extremely preterm infant survivors in Australia and New Zealand.",
+      "summary": "To evaluate neurodevelopmental outcomes at 2-3 years of age among survivors of extremely preterm infant (EPI).\nAnalysis of prospectively collected Australian and New Zealand Neonatal Network data on infants born <28 weeks' gestation between 2010 and 2019.\nThe prevalence of neurodevelopmental impairment (NDI), defined as any moderate to severe cerebral palsy (CP), sensory impairment or developmental delay (score <70) at 2-3 years of age was determined. Epoch comparisons (2010-204 vs 2015-2019) and the impact of major morbidity on NDI were examined, adjusting for maternal age, antenatal steroids, gestational age, Apgar score, admission temperature, sex and breast milk feeding.\nOf 6617 EPIs, 15.5% had NDI. Developmental delay was most prevalent (14.5%), including language (11.1%), motor (5.9%), cognitive (5.7%) domains, followed by CP (3.2%), deafness (1.4%) and blindness (0.4%). Compared with infants without morbidity, adjusted odds of NDI increased with one (adjusted OR (aOR) 1.50, 95% CI 1.21 to 1.84), two (aOR 2.09, 95% CI 1.60 to 2.53) and three or more coexisting morbidities (aOR 3.56, 95% CI 2.73 to 4.65). Between epochs, bronchopulmonary dysplasia increased by 6.9% and retinopathy of prematurity by 3.8%, alongside a rise in developmental delay (10.3% to 17.8%), contributing to a 6.6% absolute increase in NDI. Survivors born at 22-23 weeks had the highest NDI rates, increasing from 23.0% to 26.4%.\nNDI rates among EPI increased over time and were associated with increasing multiple morbidities. Although changes in EPIs survival patterns may have contributed to these trends, reducing neonatal morbidities and strengthening neuroprotective care remain priorities.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
+      "doi": "10.1136/archdischild-2025-330101",
+      "pmid": "42697710",
+      "item_type": "journalArticle",
+      "date": "2026-Sep-04",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-058",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E049",
+        "PMID": "42697710",
+        "Source candidate ID": "pubmed:42697710",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
+        "NeuroNZ Condition IDs": "NC-058"
+      },
+      "bibliography": {
+        "publicationTitle": "Archives of disease in childhood. Fetal and neonatal edition",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Temesgen",
+            "lastName": "Getaneh"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nusrat",
+            "lastName": "Homaira"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Abrar",
+            "lastName": "Chughtai"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Trisha",
+            "lastName": "Parmar"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Elizabeth Maria",
+            "lastName": "Hurrion"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Georgina",
+            "lastName": "Chambers"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Alice",
+            "lastName": "Rumbold"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kei",
+            "lastName": "Lui"
+          },
+          {
+            "creatorType": "author",
+            "name": "Australia and New Zealand Neonatal Network"
+          }
+        ],
+        "date": "2026-Sep-04",
+        "volume": "112",
+        "issue": "1",
+        "pages": "F64-F71",
+        "ISSN": "1468-2052",
+        "DOI": "10.1136/archdischild-2025-330101",
+        "journalAbbreviation": "Arch Dis Child Fetal Neonatal Ed",
+        "language": "eng",
+        "PMID": "42697710",
+        "PMCID": "",
+        "rights": "© Author(s) (or their employer(s)) 2026. Re-use permitted under CC BY-NC. No commercial re-use. See rights and permissions. Published by BMJ Group.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-10-02T02:37:57Z"
+      },
+      "date_added": "2026-10-01T23:39:35Z",
+      "date_modified": "2026-12-20T20:52:04Z",
+      "condition_ids": [
+        "NC-058"
+      ]
+    },
+    {
       "stable_id": "E051",
       "zotero_key": "W676JVMB",
       "zotero_version": 975,
@@ -5725,105 +6034,6 @@
       ]
     },
     {
-      "stable_id": "E049",
-      "zotero_key": "59CVR6FA",
-      "zotero_version": 952,
-      "title": "Neurodevelopmental impairment and morbidity patterns across two epochs among extremely preterm infant survivors in Australia and New Zealand.",
-      "summary": "To evaluate neurodevelopmental outcomes at 2-3 years of age among survivors of extremely preterm infant (EPI).\nAnalysis of prospectively collected Australian and New Zealand Neonatal Network data on infants born <28 weeks' gestation between 2010 and 2019.\nThe prevalence of neurodevelopmental impairment (NDI), defined as any moderate to severe cerebral palsy (CP), sensory impairment or developmental delay (score <70) at 2-3 years of age was determined. Epoch comparisons (2010-204 vs 2015-2019) and the impact of major morbidity on NDI were examined, adjusting for maternal age, antenatal steroids, gestational age, Apgar score, admission temperature, sex and breast milk feeding.\nOf 6617 EPIs, 15.5% had NDI. Developmental delay was most prevalent (14.5%), including language (11.1%), motor (5.9%), cognitive (5.7%) domains, followed by CP (3.2%), deafness (1.4%) and blindness (0.4%). Compared with infants without morbidity, adjusted odds of NDI increased with one (adjusted OR (aOR) 1.50, 95% CI 1.21 to 1.84), two (aOR 2.09, 95% CI 1.60 to 2.53) and three or more coexisting morbidities (aOR 3.56, 95% CI 2.73 to 4.65). Between epochs, bronchopulmonary dysplasia increased by 6.9% and retinopathy of prematurity by 3.8%, alongside a rise in developmental delay (10.3% to 17.8%), contributing to a 6.6% absolute increase in NDI. Survivors born at 22-23 weeks had the highest NDI rates, increasing from 23.0% to 26.4%.\nNDI rates among EPI increased over time and were associated with increasing multiple morbidities. Although changes in EPIs survival patterns may have contributed to these trends, reducing neonatal morbidities and strengthening neuroprotective care remain priorities.",
-      "source_organisation": "",
-      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
-      "doi": "10.1136/archdischild-2025-330101",
-      "pmid": "42697710",
-      "item_type": "journalArticle",
-      "date": "2026-Sep-04",
-      "tags": [
-        "category:Journal Article",
-        "nzneuro:condition:NC-058",
-        "nzneuro:phase2",
-        "source-type:Journal Articles",
-        "source:pubmed",
-        "type:evidence",
-        "type:publication"
-      ],
-      "extra": {
-        "NeuroNZ Evidence ID": "E049",
-        "PMID": "42697710",
-        "Source candidate ID": "pubmed:42697710",
-        "Source category": "Published research",
-        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
-        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
-        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
-        "NeuroNZ Condition IDs": "NC-058"
-      },
-      "bibliography": {
-        "publicationTitle": "Archives of disease in childhood. Fetal and neonatal edition",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Temesgen",
-            "lastName": "Getaneh"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Nusrat",
-            "lastName": "Homaira"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Abrar",
-            "lastName": "Chughtai"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Trisha",
-            "lastName": "Parmar"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Elizabeth Maria",
-            "lastName": "Hurrion"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Georgina",
-            "lastName": "Chambers"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Alice",
-            "lastName": "Rumbold"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Kei",
-            "lastName": "Lui"
-          },
-          {
-            "creatorType": "author",
-            "name": "Australia and New Zealand Neonatal Network"
-          }
-        ],
-        "date": "2026-Sep-04",
-        "volume": "",
-        "issue": "",
-        "pages": "",
-        "ISSN": "1468-2052",
-        "DOI": "10.1136/archdischild-2025-330101",
-        "journalAbbreviation": "Arch Dis Child Fetal Neonatal Ed",
-        "language": "eng",
-        "PMID": "42697710",
-        "PMCID": "",
-        "rights": "© Author(s) (or their employer(s)) 2026. Re-use permitted under CC BY-NC. No commercial re-use. See rights and permissions. Published by BMJ Group.",
-        "libraryCatalog": "PubMed",
-        "accessDate": "2026-10-02T02:37:57Z"
-      },
-      "date_added": "2026-10-01T23:39:35Z",
-      "date_modified": "2026-10-14T09:01:17Z",
-      "condition_ids": [
-        "NC-058"
-      ]
-    },
-    {
       "stable_id": "E050",
       "zotero_key": "Y5RPBKEL",
       "zotero_version": 951,
@@ -6098,91 +6308,6 @@
       },
       "date_added": "2026-10-01T23:39:34Z",
       "date_modified": "2026-10-14T09:01:16Z",
-      "condition_ids": [
-        "NC-072"
-      ]
-    },
-    {
-      "stable_id": "E046",
-      "zotero_key": "Y5IS5BVH",
-      "zotero_version": 955,
-      "title": "Dabigatran use and cerebrovascular event risk across body mass index in atrial fibrillation: a real-world nested case-control study.",
-      "summary": "Dabigatran is widely used for stroke prevention in atrial fibrillation (AF), but concerns remain regarding its effectiveness in patients with Class III obesity ( BMI ≥40 kg/m2.) We evaluated the association between dabigatran use in patients with AF and ischaemic stroke (IS) or transient ischaemic attack (TIA) across body mass index (BMI) categories in a multiethnic New Zealand population. In this retrospective nested case-control study, cases with incident IS/TIA were identified from the fifth Auckland Regional Community Stroke Study (1st September 2020-31st August 2021), and event-free controls were randomly selected from the National Minimum Dataset. Multivariable logistic regression was used to estimate adjusted odds ratios (aORs) for IS/TIA, and effect modification by BMI catergory (< 30, 30-39.9, ≥40 kg/m2) was assessed using an interaction term. Among 1,854 patients with AF (295 cases, 1,559 controls), dabigatran use was associated with lower odds of IS/TIA (adjusted odds ratio [aOR] 0.50, 95% CI 0.38-0.68). After multivariable adjustment, BMI was not independently associated with IS/TIA risk. The association between dabigatran use and lower IS/TIA risk was similar in patients with BMI <30 and 30-39.9 kg/m2, but the point estimate shifted towards the null in patients with BMI ≥40 kg/m2 and was imprecise. There was no statistical evidence of effect modification by BMI (p-interaction=0.49), although clinically important attenuation in Class III obesity could not be excluded. In this real-world nested case-control study, there was no clear statistical evidence of BMI-related effect modification; however, the study had limited power in patients with BMI ≥40 kg/m2, and clinically important attenuation, including the possibility of no reduction in IS/TIA odds with dabigatran use in Class III obesity cannot be excluded.",
-      "source_organisation": "",
-      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42704410/",
-      "doi": "10.1007/s11239-026-03394-1",
-      "pmid": "42704410",
-      "item_type": "journalArticle",
-      "date": "2026-Sep-07",
-      "tags": [
-        "category:Journal Article",
-        "nzneuro:condition:NC-072",
-        "nzneuro:phase2",
-        "source-type:Journal Articles",
-        "source:pubmed",
-        "type:evidence",
-        "type:publication"
-      ],
-      "extra": {
-        "NeuroNZ Evidence ID": "E046",
-        "PMID": "42704410",
-        "Source candidate ID": "pubmed:42704410",
-        "Source category": "Published research",
-        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
-        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
-        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42704410/",
-        "NeuroNZ Condition IDs": "NC-072"
-      },
-      "bibliography": {
-        "publicationTitle": "Journal of thrombosis and thrombolysis",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Karim M",
-            "lastName": "Mahawish"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Valery",
-            "lastName": "Feigin"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "P Alan",
-            "lastName": "Barber"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Derrick A",
-            "lastName": "Bennett"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Rita",
-            "lastName": "Krishnamurthi"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Harvey D",
-            "lastName": "White"
-          }
-        ],
-        "date": "2026-Sep-07",
-        "volume": "",
-        "issue": "",
-        "pages": "",
-        "ISSN": "1573-742X",
-        "DOI": "10.1007/s11239-026-03394-1",
-        "journalAbbreviation": "J Thromb Thrombolysis",
-        "language": "eng",
-        "PMID": "42704410",
-        "PMCID": "",
-        "rights": "© 2026. The Author(s).",
-        "libraryCatalog": "PubMed",
-        "accessDate": "2026-10-02T02:37:57Z"
-      },
-      "date_added": "2026-10-01T23:39:33Z",
-      "date_modified": "2026-10-14T09:01:15Z",
       "condition_ids": [
         "NC-072"
       ]
