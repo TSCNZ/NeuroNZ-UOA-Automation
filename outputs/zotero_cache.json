@@ -4445,6 +4445,645 @@
   ],
   "evidence": [
     {
+      "stable_id": "E068",
+      "zotero_key": "T6VWDU7U",
+      "zotero_version": 983,
+      "title": "The dementia and aged care study (DACS): a cluster randomised trial of the effectiveness of multicomponent cognitive behaviour therapy for reducing depressive and anxiety symptoms in older adults living with dementia in nursing homes.",
+      "summary": "Depressive and anxiety symptoms are common in older adults living with dementia in nursing homes. This study examined if a multicomponent form of cognitive behaviour therapy (m-CBT) was effective for improving such symptoms and quality of life in this cohort.\nThe cluster-randomised trial involved 21 nursing homes, randomly allocated to m-CBT or usual care. The sample comprised 128 residents with dementia aged 65 or above with clinically significant levels of depressive or anxiety symptoms. The intervention comprised 20 individual sessions with residents, a dementia education workshop for families and staff, a family support group program and staff consultation sessions. Outcomes were assessed by research assistants, blinded to allocation, at baseline, post-treatment (6-month post-randomisation) and follow-up (9-month post-randomisation).\nLinear mixed effects models were used to compare changes in outcomes by group. By post-treatment, anxiety reduced significantly for participants receiving m-CBT (n = 66, 11 homes) compared to controls (n = 62, 10 homes; f = 0.11). The reduction in depressive symptoms was not significantly different between groups, f = .04. Quality of life did not change significantly in either group. By 9-month follow-up, outcomes between groups were not significantly different.\nPoor treatment attendance, inadequate fidelity assessment and low statistical power in the current study highlight the need for adequately powered trials to confirm these findings.\nThis is the first study to support CBT as a potentially effective treatment for anxiety symptoms in older adults living with dementia in nursing homes.Trial registration. Australian New Zealand Clinical Trials Registry: ACTRN12618000241235.\nMulticomponent cognitive behaviour therapy (m-CBT) may be more effective than usual care for reducing anxiety symptoms in nursing home residents living with dementia.m-CBT was not more effective than usual care in improving depressive symptoms or quality of life in residents living with dementia.This is the first study to support m-CBT as a potentially effective treatment for anxiety symptoms in older adults living with dementia in nursing homes. However, several methodological limitations of the current study need to be resolved to improve confidence in this finding.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42449205/",
+      "doi": "10.1080/13607863.2026.2695265",
+      "pmid": "42449205",
+      "item_type": "journalArticle",
+      "date": "2026-Dec",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-002",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E068",
+        "PMID": "42449205",
+        "Source candidate ID": "pubmed:42449205",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42449205/",
+        "NeuroNZ Condition IDs": "NC-002"
+      },
+      "bibliography": {
+        "publicationTitle": "Aging & mental health",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Sunil",
+            "lastName": "Bhar"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Deborah",
+            "lastName": "Koder"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Mark",
+            "lastName": "Silver"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rebecca",
+            "lastName": "Collins"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jahar",
+            "lastName": "Bhowmik"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Raaj Kishore",
+            "lastName": "Biswas"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Ann",
+            "lastName": "Reilly"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Victoria",
+            "lastName": "Jacques"
+          }
+        ],
+        "date": "2026-Dec",
+        "volume": "30",
+        "issue": "12",
+        "pages": "2976-2988",
+        "ISSN": "1364-6915",
+        "DOI": "10.1080/13607863.2026.2695265",
+        "journalAbbreviation": "Aging Ment Health",
+        "language": "eng",
+        "PMID": "42449205",
+        "PMCID": "",
+        "rights": "",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-12-27T21:38:57Z"
+      },
+      "date_added": "2026-12-27T21:39:14Z",
+      "date_modified": "2026-12-27T21:39:14Z",
+      "condition_ids": [
+        "NC-002"
+      ]
+    },
+    {
+      "stable_id": "E049",
+      "zotero_key": "59CVR6FA",
+      "zotero_version": 982,
+      "title": "Neurodevelopmental impairment and morbidity patterns across two epochs among extremely preterm infant survivors in Australia and New Zealand.",
+      "summary": "To evaluate neurodevelopmental outcomes at 2-3 years of age among survivors of extremely preterm infant (EPI).\nAnalysis of prospectively collected Australian and New Zealand Neonatal Network data on infants born <28 weeks' gestation between 2010 and 2019.\nThe prevalence of neurodevelopmental impairment (NDI), defined as any moderate to severe cerebral palsy (CP), sensory impairment or developmental delay (score <70) at 2-3 years of age was determined. Epoch comparisons (2010-204 vs 2015-2019) and the impact of major morbidity on NDI were examined, adjusting for maternal age, antenatal steroids, gestational age, Apgar score, admission temperature, sex and breast milk feeding.\nOf 6617 EPIs, 15.5% had NDI. Developmental delay was most prevalent (14.5%), including language (11.1%), motor (5.9%), cognitive (5.7%) domains, followed by CP (3.2%), deafness (1.4%) and blindness (0.4%). Compared with infants without morbidity, adjusted odds of NDI increased with one (adjusted OR (aOR) 1.50, 95% CI 1.21 to 1.84), two (aOR 2.09, 95% CI 1.60 to 2.53) and three or more coexisting morbidities (aOR 3.56, 95% CI 2.73 to 4.65). Between epochs, bronchopulmonary dysplasia increased by 6.9% and retinopathy of prematurity by 3.8%, alongside a rise in developmental delay (10.3% to 17.8%), contributing to a 6.6% absolute increase in NDI. Survivors born at 22-23 weeks had the highest NDI rates, increasing from 23.0% to 26.4%.\nNDI rates among EPI increased over time and were associated with increasing multiple morbidities. Although changes in EPIs survival patterns may have contributed to these trends, reducing neonatal morbidities and strengthening neuroprotective care remain priorities.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
+      "doi": "10.1136/archdischild-2025-330101",
+      "pmid": "42697710",
+      "item_type": "journalArticle",
+      "date": "2026-Sep-04",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-058",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E049",
+        "PMID": "42697710",
+        "Source candidate ID": "pubmed:42697710",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
+        "NeuroNZ Condition IDs": "NC-058"
+      },
+      "bibliography": {
+        "publicationTitle": "Archives of disease in childhood. Fetal and neonatal edition",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Temesgen",
+            "lastName": "Getaneh"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nusrat",
+            "lastName": "Homaira"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Abrar",
+            "lastName": "Chughtai"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Trisha",
+            "lastName": "Parmar"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Elizabeth Maria",
+            "lastName": "Hurrion"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Georgina",
+            "lastName": "Chambers"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Alice",
+            "lastName": "Rumbold"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kei",
+            "lastName": "Lui"
+          },
+          {
+            "creatorType": "author",
+            "name": "Australia and New Zealand Neonatal Network"
+          }
+        ],
+        "date": "2026-Sep-04",
+        "volume": "112",
+        "issue": "1",
+        "pages": "F64-F71",
+        "ISSN": "1468-2052",
+        "DOI": "10.1136/archdischild-2025-330101",
+        "journalAbbreviation": "Arch Dis Child Fetal Neonatal Ed",
+        "language": "eng",
+        "PMID": "42697710",
+        "PMCID": "PMC13897338",
+        "rights": "© Author(s) (or their employer(s)) 2026. Re-use permitted under CC BY-NC. No commercial re-use. See rights and permissions. Published by BMJ Group.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-10-02T02:37:57Z"
+      },
+      "date_added": "2026-10-01T23:39:35Z",
+      "date_modified": "2026-12-27T21:39:12Z",
+      "condition_ids": [
+        "NC-058"
+      ]
+    },
+    {
+      "stable_id": "E067",
+      "zotero_key": "DI7ZUCDB",
+      "zotero_version": 981,
+      "title": "Subscalp EEG Augmentation For Accuracy and Reliability in Epilepsy Reviews (SEAFARER): protocol for a prospective open-label multicentre intervention trial of a subscalp EEG device.",
+      "summary": "Seizure diaries, and patient self-reporting more generally, are a cornerstone of clinical epilepsy care and research, despite their well-known inaccuracy. These inaccuracies mean epilepsy diagnosis and management are challenging. Quality of life for people with epilepsy is also significantly impacted by the uncertainty around seizure occurrence. Video-electroencephalography (EEG) is the gold standard for seizure detection; however, it is resource intensive and is only performed for a limited time period. Subscalp EEG systems offer ultra-long-term continuous EEG monitoring and a potential solution to these problems; however, their clinical benefit is not yet established. The aim of this study is to evaluate the clinical utility of adjunctive subscalp EEG in epilepsy management.\nSubscalp EEG Augmentation For Accuracy and Reliability in Epilepsy Reviews is an open-label, multicentre, prospective interventional study of a novel subscalp EEG device: the Minder implantable continuous EEG monitoring system (from Epiminder Limited). The primary outcome will compare the accuracy of seizure counting using subscalp EEG with the patient-reported seizure counts (seizure diary). Secondary outcomes (exploratory) include changes to clinical management, seizure frequency, quality of life, mood, seizure severity and side effects. Health economic and implementation evaluations will also be performed.\nApproval for the proposed study has been obtained from the Alfred Hospital human research ethics committee (HREC/101635/Alfred-2023). The findings will be submitted to peer-reviewed scientific journals for publication.\nACTRN12625000231448, Australian New Zealand Clinical Trials Registry.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/43243327/",
+      "doi": "10.1136/bmjopen-2026-125889",
+      "pmid": "43243327",
+      "item_type": "journalArticle",
+      "date": "2026-Dec-26",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-023",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E067",
+        "PMID": "43243327",
+        "Source candidate ID": "pubmed:43243327",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/43243327/",
+        "NeuroNZ Condition IDs": "NC-023"
+      },
+      "bibliography": {
+        "publicationTitle": "BMJ open",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Lisa",
+            "lastName": "Gillinder"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Peter",
+            "lastName": "Hingston"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Zanfina",
+            "lastName": "Ademi"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kristian J",
+            "lastName": "Bulluss"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Zhibin",
+            "lastName": "Chen"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Lauren J",
+            "lastName": "Christie"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Matthew J",
+            "lastName": "Gutman"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Patrick",
+            "lastName": "Kwan"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Clara",
+            "lastName": "Marquina"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "John-Paul",
+            "lastName": "Nicolo"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Terence J",
+            "lastName": "O'Brien"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Piero",
+            "lastName": "Perucca"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sandi",
+            "lastName": "Rodiger"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Lisa",
+            "lastName": "Todd"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Evelyn I",
+            "lastName": "Zammit"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Amy J",
+            "lastName": "Halliday"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Hugh D",
+            "lastName": "Simpson"
+          }
+        ],
+        "date": "2026-Dec-26",
+        "volume": "16",
+        "issue": "12",
+        "pages": "e125889",
+        "ISSN": "2044-6055",
+        "DOI": "10.1136/bmjopen-2026-125889",
+        "journalAbbreviation": "BMJ Open",
+        "language": "eng",
+        "PMID": "43243327",
+        "PMCID": "",
+        "rights": "© Author(s) (or their employer(s)) 2026. Re-use permitted under CC BY. Published by BMJ Group.",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-12-27T21:38:57Z"
+      },
+      "date_added": "2026-12-27T21:39:10Z",
+      "date_modified": "2026-12-27T21:39:10Z",
+      "condition_ids": [
+        "NC-023"
+      ]
+    },
+    {
+      "stable_id": "E066",
+      "zotero_key": "8HWPFCJS",
+      "zotero_version": 980,
+      "title": "Stroke RiskometerTM mobile phone application improves stroke knowledge in a randomized controlled trial.",
+      "summary": "Increasing knowledge about stroke may reduce its burden. We examined the effect of the Stroke RiskometerTM mobile phone application (the App) on stroke knowledge in a randomized controlled trial (RCT).\nThis was a pre-specified secondary outcome analysis in a phase III, prospective, participant and outcome assessor-blinded, two-arm RCT in Australia and New Zealand. Participants were recruited between 2021 and 2023, aged 35-75 years, with ⩾2 stroke risk factors and no cardiovascular disease history. Participants were randomized after assessment of stroke risk factors and knowledge to the intervention group (IG-received risk factor assessment by email and links to the App), and the usual care group (UCG-received risk factor assessment with links to generic information by email). Stroke knowledge was measured at baseline, 3, 6, and 12 months using six validated questions (total score 0 (low knowledge) to 19 (high knowledge)). We used linear and logistic mixed-effects modeling to assess differences in the level of overall stroke knowledge and domains (description, warning signs, risk factors, management) between IG and UCG at each time point. Effect modification of the intervention with age, sex, level of education, ethnicity, socioeconomic status (SES), and country was assessed.\nThere were 862 participants (mean age: 58.1 years (standard deviation (SD): 10.8), 63.0% female, 61.6% tertiary educated, 73.3% European, and 14.7% most disadvantaged area-level SES) randomized to IG (n = 429) and UCG (n = 433). Dropouts (IG/UCG) were as follows: 7.9%/4.8% at 3 months, 3.0%/1.8% at 6 months, and 13.5%/9.0% at 12 months. The time-IG interaction showed a statistically significantly increased overall stroke knowledge (β = 0.50, 95% confidence interval (CI) = 0.02, 0.97) compared with UCG at 6 months only. The intervention effect was stronger in tertiary educated, non-European, and non-Indigenous ethnic groups, and the least disadvantaged SES group. For domains, IG was more likely to correctly identify stroke risk factors (odds ratio (OR) = 1.92, 95% CI = 1.09, 3.39) at 3 months, compared with UCG.\nThe Stroke RiskometerTM App modestly improved stroke knowledge compared with UCG at 6 months but lacks evidence for retaining knowledge at 12 months. As knowledge can drive behavior change, the App may be a tool to enhance primary stroke prevention.\nACTRN12621000211864.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42057253/",
+      "doi": "10.1177/17474930261449736",
+      "pmid": "42057253",
+      "item_type": "journalArticle",
+      "date": "2027-Jan",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E066",
+        "PMID": "42057253",
+        "Source candidate ID": "pubmed:42057253",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42057253/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "International journal of stroke : official journal of the International Stroke Society",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Addisu Dabi",
+            "lastName": "Wake"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rita",
+            "lastName": "Krishnamurthi"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Brooklyn J",
+            "lastName": "Fraser"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Katherine",
+            "lastName": "Chappell"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Valery L",
+            "lastName": "Feigin"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Amanda G",
+            "lastName": "Thrift"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Timothy",
+            "lastName": "Kleinig"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Dominique A",
+            "lastName": "Cadilhac"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Derrick A",
+            "lastName": "Bennett"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Mark R",
+            "lastName": "Nelson"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Tara",
+            "lastName": "Purvis"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Shabnam",
+            "lastName": "Jalili-Moghaddam"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Gemma",
+            "lastName": "Kitsos"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Eleanor",
+            "lastName": "Horton"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Brenda",
+            "lastName": "Booth"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Seana L",
+            "lastName": "Gall"
+          }
+        ],
+        "date": "2027-Jan",
+        "volume": "22",
+        "issue": "1",
+        "pages": "99-109",
+        "ISSN": "1747-4949",
+        "DOI": "10.1177/17474930261449736",
+        "journalAbbreviation": "Int J Stroke",
+        "language": "eng",
+        "PMID": "42057253",
+        "PMCID": "PMC13893927",
+        "rights": "",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-12-27T21:38:57Z"
+      },
+      "date_added": "2026-12-27T21:39:09Z",
+      "date_modified": "2026-12-27T21:39:09Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
+      "stable_id": "E065",
+      "zotero_key": "AVXKQX9N",
+      "zotero_version": 979,
+      "title": "World Stroke Organization (WSO) rehabilitation certification program.",
+      "summary": "Rehabilitation has been identified by the World Stroke Organization (WSO) as a key priority to reduce the global burden of stroke. Global access to rehabilitation is inconsistent and is particularly limited in low-and-middle-income countries. Progress in rehabilitation has not been as well evidenced as progress in acute care. The WSO certification program, which commenced in 2021, focuses on acute interventions. A rehabilitation certification program, applicable in both inpatient and outpatient rehabilitation settings, has been developed to complement the acute certification program to address global implementation of evidence-based stroke care.\nTo develop globally applicable, evidence-based, stroke rehabilitation recommendations and performance metrics for use in a stroke rehabilitation certification program.\nStrong recommendations were extracted from high-quality stroke rehabilitation Clinical Practice Guidelines, systematic reviews and syntheses of clinical practice guidelines, and from the defining criteria of the International Stroke Recovery and Rehabilitation Alliance (ISRRA) Centers of Clinical Excellence. The WSO Rehabilitation Implementation Committee led the development of the recommendations and invited input from three international, multidisciplinary consultation groups. Group 1 compared strong recommendations from the Australia/New Zealand Living Guidelines with other international guidelines to identify consistent, high-quality recommendations. Group 2 mapped recommendations from global guideline syntheses against the Australia/New Zealand Living Guidelines. Group 3 reviewed and adapted the ISRRA Center of Clinical Excellence recommendations. Recommendations were consolidated through consensus meetings involving representatives from each workgroup, including people from high, upper-middle, and lower-middle-income countries. Strong recommendations that were consistent across teams, alongside additional recommendations based on certainty of evidence, anticipated risk versus benefit, and relevance across settings, were included as patient-level recommendations in the implementation certification program. Service-level recommendations were generated through consensus or derived from existing guidelines. An implementation manual, outlining \"what,\" \"who,\" and \"how,\" as well as indicators to demonstrate performance of each recommendation, was developed to support clinical implementation and to facilitate assessment for certification. The criteria were piloted between November 2024 and September 2025 at 15 centers in six upper- and lower-middle-income countries (three continents) and subsequently refined. Expectations (mandatory or recommended) for each level of certification (Minimal, Essential and Advanced) were set post-pilot through rating strength of evidence, a series of group discussions and review of pilot data.ResultsFifty-five recommendations were included. Nine recommendations address service-level indicators, and 46 address patient-level indicators. Service-level indicators address defining features of rehabilitation services that are not apparent in individual patient medical record audits. Patient-level indicators address management of swallowing impairment, nutrition and hydration, information provision and goal setting, amount and timing of rehabilitation, exercise and motor rehabilitation, visual function, communication, mood and cognition, management of complications, and discharge planning and support. An implementation manual complements the recommendations to guide clinical care and consistent assessment.ConclusionsThe WSO rehabilitation recommendations and performance metrics incorporate the most current evidence and have been refined following pilot-testing. The recommendations are globally relevant and support both resource-limited and high-income settings in participating in the rehabilitation certification program to advance international stroke rehabilitation delivery.",
+      "source_organisation": "",
+      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42390941/",
+      "doi": "10.1177/17474930261463019",
+      "pmid": "42390941",
+      "item_type": "journalArticle",
+      "date": "2027-Jan",
+      "tags": [
+        "category:Journal Article",
+        "nzneuro:condition:NC-072",
+        "nzneuro:phase2",
+        "source-type:Journal Articles",
+        "source:pubmed",
+        "type:evidence",
+        "type:publication"
+      ],
+      "extra": {
+        "NeuroNZ Evidence ID": "E065",
+        "PMID": "42390941",
+        "Source candidate ID": "pubmed:42390941",
+        "Source category": "Published research",
+        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
+        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
+        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42390941/",
+        "NeuroNZ Condition IDs": "NC-072"
+      },
+      "bibliography": {
+        "publicationTitle": "International journal of stroke : official journal of the International Stroke Society",
+        "creators": [
+          {
+            "creatorType": "author",
+            "firstName": "Jessica",
+            "lastName": "Nolan"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Kwah",
+            "lastName": "Li Khim"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Dorcas Bc",
+            "lastName": "Gandhi"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jussara A Oliveira",
+            "lastName": "Baggio"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Shamala",
+            "lastName": "Thilarajah"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Marina",
+            "lastName": "Charalambous"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Emily A",
+            "lastName": "Stevens"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Fiona J",
+            "lastName": "Rowe"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Marie-Louise",
+            "lastName": "Bird"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Nevine",
+            "lastName": "El Nahas"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sanjana",
+            "lastName": "Gururaj"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Patricia",
+            "lastName": "Meier"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sharon D",
+            "lastName": "Ignacio"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Jeyaraj D",
+            "lastName": "Pandian"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Rachel C",
+            "lastName": "Stockley"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Julie",
+            "lastName": "Bernhardt"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sheila",
+            "lastName": "Martins"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Gillian",
+            "lastName": "Mead"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Simiao",
+            "lastName": "Wu"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Norhayati",
+            "lastName": "Hussein"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Thoshenthri",
+            "lastName": "Kandasamy"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Sean I",
+            "lastName": "Savitz"
+          },
+          {
+            "creatorType": "author",
+            "firstName": "Elizabeth A",
+            "lastName": "Lynch"
+          }
+        ],
+        "date": "2027-Jan",
+        "volume": "22",
+        "issue": "1",
+        "pages": "47-60",
+        "ISSN": "1747-4949",
+        "DOI": "10.1177/17474930261463019",
+        "journalAbbreviation": "Int J Stroke",
+        "language": "eng",
+        "PMID": "42390941",
+        "PMCID": "PMC13893945",
+        "rights": "",
+        "libraryCatalog": "PubMed",
+        "accessDate": "2026-12-27T21:38:57Z"
+      },
+      "date_added": "2026-12-27T21:39:08Z",
+      "date_modified": "2026-12-27T21:39:08Z",
+      "condition_ids": [
+        "NC-072"
+      ]
+    },
+    {
       "stable_id": "E046",
       "zotero_key": "Y5IS5BVH",
       "zotero_version": 978,
@@ -4652,105 +5291,6 @@
       "date_modified": "2026-12-20T20:52:04Z",
       "condition_ids": [
         "NC-002"
-      ]
-    },
-    {
-      "stable_id": "E049",
-      "zotero_key": "59CVR6FA",
-      "zotero_version": 976,
-      "title": "Neurodevelopmental impairment and morbidity patterns across two epochs among extremely preterm infant survivors in Australia and New Zealand.",
-      "summary": "To evaluate neurodevelopmental outcomes at 2-3 years of age among survivors of extremely preterm infant (EPI).\nAnalysis of prospectively collected Australian and New Zealand Neonatal Network data on infants born <28 weeks' gestation between 2010 and 2019.\nThe prevalence of neurodevelopmental impairment (NDI), defined as any moderate to severe cerebral palsy (CP), sensory impairment or developmental delay (score <70) at 2-3 years of age was determined. Epoch comparisons (2010-204 vs 2015-2019) and the impact of major morbidity on NDI were examined, adjusting for maternal age, antenatal steroids, gestational age, Apgar score, admission temperature, sex and breast milk feeding.\nOf 6617 EPIs, 15.5% had NDI. Developmental delay was most prevalent (14.5%), including language (11.1%), motor (5.9%), cognitive (5.7%) domains, followed by CP (3.2%), deafness (1.4%) and blindness (0.4%). Compared with infants without morbidity, adjusted odds of NDI increased with one (adjusted OR (aOR) 1.50, 95% CI 1.21 to 1.84), two (aOR 2.09, 95% CI 1.60 to 2.53) and three or more coexisting morbidities (aOR 3.56, 95% CI 2.73 to 4.65). Between epochs, bronchopulmonary dysplasia increased by 6.9% and retinopathy of prematurity by 3.8%, alongside a rise in developmental delay (10.3% to 17.8%), contributing to a 6.6% absolute increase in NDI. Survivors born at 22-23 weeks had the highest NDI rates, increasing from 23.0% to 26.4%.\nNDI rates among EPI increased over time and were associated with increasing multiple morbidities. Although changes in EPIs survival patterns may have contributed to these trends, reducing neonatal morbidities and strengthening neuroprotective care remain priorities.",
-      "source_organisation": "",
-      "primary_link": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
-      "doi": "10.1136/archdischild-2025-330101",
-      "pmid": "42697710",
-      "item_type": "journalArticle",
-      "date": "2026-Sep-04",
-      "tags": [
-        "category:Journal Article",
-        "nzneuro:condition:NC-058",
-        "nzneuro:phase2",
-        "source-type:Journal Articles",
-        "source:pubmed",
-        "type:evidence",
-        "type:publication"
-      ],
-      "extra": {
-        "NeuroNZ Evidence ID": "E049",
-        "PMID": "42697710",
-        "Source candidate ID": "pubmed:42697710",
-        "Source category": "Published research",
-        "Availability / Access": "Public PubMed abstract; full-text access varies by publisher",
-        "Review status": "Automated source and relevance checks passed; catalogue linkage pending review",
-        "All evidence URLs": "https://pubmed.ncbi.nlm.nih.gov/42697710/",
-        "NeuroNZ Condition IDs": "NC-058"
-      },
-      "bibliography": {
-        "publicationTitle": "Archives of disease in childhood. Fetal and neonatal edition",
-        "creators": [
-          {
-            "creatorType": "author",
-            "firstName": "Temesgen",
-            "lastName": "Getaneh"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Nusrat",
-            "lastName": "Homaira"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Abrar",
-            "lastName": "Chughtai"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Trisha",
-            "lastName": "Parmar"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Elizabeth Maria",
-            "lastName": "Hurrion"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Georgina",
-            "lastName": "Chambers"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Alice",
-            "lastName": "Rumbold"
-          },
-          {
-            "creatorType": "author",
-            "firstName": "Kei",
-            "lastName": "Lui"
-          },
-          {
-            "creatorType": "author",
-            "name": "Australia and New Zealand Neonatal Network"
-          }
-        ],
-        "date": "2026-Sep-04",
-        "volume": "112",
-        "issue": "1",
-        "pages": "F64-F71",
-        "ISSN": "1468-2052",
-        "DOI": "10.1136/archdischild-2025-330101",
-        "journalAbbreviation": "Arch Dis Child Fetal Neonatal Ed",
-        "language": "eng",
-        "PMID": "42697710",
-        "PMCID": "",
-        "rights": "© Author(s) (or their employer(s)) 2026. Re-use permitted under CC BY-NC. No commercial re-use. See rights and permissions. Published by BMJ Group.",
-        "libraryCatalog": "PubMed",
-        "accessDate": "2026-10-02T02:37:57Z"
-      },
-      "date_added": "2026-10-01T23:39:35Z",
-      "date_modified": "2026-12-20T20:52:04Z",
-      "condition_ids": [
-        "NC-058"
       ]
     },
     {

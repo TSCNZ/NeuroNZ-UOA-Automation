@@ -39,13 +39,16 @@ NZNEURO-003,review,public_text,Contains Verification pending text that should re
 NZNEURO-004,review,public_text,Contains Verification pending text that should remain internal unless approved
 NZNEURO-008,review,age_group,Recommended filter/enrichment field is blank
 NZNEURO-011,review,public_text,Contains Verification pending text that should remain internal unless approved
+pubmed:43219945,review,candidate,Animal breed match does not establish NZ relevance
 pubmed:43152003,review,candidate,Neurological study focus requires review
 pubmed:42976894,review,candidate,Neurological study focus requires review
+pubmed:43126654,review,candidate,Neurological study focus requires review
 pubmed:43181332,review,candidate,Neurological study focus requires review
 pubmed:43160705,review,candidate,Neurological study focus requires review
 pubmed:43175405,review,candidate,Animal breed match does not establish NZ relevance
 pubmed:42751425,review,candidate,Neurological study focus requires review
 pubmed:42077063,review,candidate,Neurological study focus requires review
+pubmed:43211095,review,candidate,"Missing verified PubMed title, abstract, or PMID"
 ,review,candidate,Dataset source discovery failed: neurological: Expecting value: line 1 column 1 (char 0)
 ,review,candidate,Dataset source discovery failed: stroke: Expecting value: line 1 column 1 (char 0)
 ,review,candidate,Dataset source discovery failed: dementia: Expecting value: line 1 column 1 (char 0)
@@ -129,9 +132,13 @@ XG5EYQIA,review,metadata_taxonomy,condition_link_needs_review
 65DRYX68,review,metadata_taxonomy,condition_link_needs_review
 4CAPJL5I,review,metadata_taxonomy,condition_link_needs_review
 VSLYTTQ9,review,metadata_taxonomy,condition_link_needs_review
+T6VWDU7U,review,metadata_taxonomy,catalogue_relationship_needs_review
+59CVR6FA,review,metadata_taxonomy,catalogue_relationship_needs_review
+DI7ZUCDB,review,metadata_taxonomy,catalogue_relationship_needs_review
+8HWPFCJS,review,metadata_taxonomy,catalogue_relationship_needs_review
+AVXKQX9N,review,metadata_taxonomy,catalogue_relationship_needs_review
 Y5IS5BVH,review,metadata_taxonomy,catalogue_relationship_needs_review
 X57TCB6H,review,metadata_taxonomy,catalogue_relationship_needs_review
-59CVR6FA,review,metadata_taxonomy,catalogue_relationship_needs_review
 W676JVMB,review,metadata_taxonomy,catalogue_relationship_needs_review
 DFBDEWBC,review,metadata_taxonomy,catalogue_relationship_needs_review
 XXANX4T2,review,metadata_taxonomy,catalogue_relationship_needs_review

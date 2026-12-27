@@ -1,5 +1,15 @@
 [
   {
+    "candidate_id": "pubmed:43219945",
+    "title": "Development and in-vivo evaluation of dual-drug-loaded transdermal films for prolonged release and improved Alzheimer's therapy.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Animal breed match does not establish NZ relevance"
+  },
+  {
     "candidate_id": "pubmed:43152003",
     "title": "Targeted resuscitation in potential organ donors (TRIPOD) - Perceptions of resuscitation in potential organ donors: A survey of Australian and New Zealand ICU clinicians.",
     "collection_key": "XBQFC75N",
@@ -20,6 +30,54 @@
     "reason": "Neurological study focus requires review"
   },
   {
+    "candidate_id": "pubmed:42390941",
+    "title": "World Stroke Organization (WSO) rehabilitation certification program.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E065",
+    "zotero_key": "AVXKQX9N",
+    "date_added": "2026-12-27T21:39:08Z",
+    "date_modified": "2026-12-27T21:39:08Z",
+    "zotero_version": 979,
+    "source_unavailable_fields": [
+      "rights"
+    ]
+  },
+  {
+    "candidate_id": "pubmed:42057253",
+    "title": "Stroke RiskometerTM mobile phone application improves stroke knowledge in a randomized controlled trial.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-072",
+        "name": "Stroke",
+        "matched_term": "Stroke",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E066",
+    "zotero_key": "8HWPFCJS",
+    "date_added": "2026-12-27T21:39:09Z",
+    "date_modified": "2026-12-27T21:39:09Z",
+    "zotero_version": 980,
+    "source_unavailable_fields": [
+      "rights"
+    ]
+  },
+  {
     "candidate_id": "pubmed:41793278",
     "title": "Speech-language pathology services for acquired communication disorders among indigenous peoples: A systematic review.",
     "collection_key": "XBQFC75N",
@@ -36,6 +94,40 @@
     ],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:43243327",
+    "title": "Subscalp EEG Augmentation For Accuracy and Reliability in Epilepsy Reviews (SEAFARER): protocol for a prospective open-label multicentre intervention trial of a subscalp EEG device.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-023",
+        "name": "Epilepsy",
+        "matched_term": "Epilepsy",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E067",
+    "zotero_key": "DI7ZUCDB",
+    "date_added": "2026-12-27T21:39:10Z",
+    "date_modified": "2026-12-27T21:39:10Z",
+    "zotero_version": 981,
+    "source_unavailable_fields": [
+      "PMCID"
+    ]
+  },
+  {
+    "candidate_id": "pubmed:43126654",
+    "title": "International variation in care for infants born at 22-23 weeks of gestation.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "review",
+    "reason": "Neurological study focus requires review"
   },
   {
     "candidate_id": "pubmed:42843495",
@@ -80,19 +172,15 @@
     ],
     "zotero_key": "59CVR6FA",
     "evidence_id": "E049",
-    "source_unavailable_fields": [
-      "PMCID"
-    ],
+    "source_unavailable_fields": [],
     "status": "metadata_updated_verified",
     "changed_fields": [
-      "issue",
-      "pages",
-      "volume"
+      "PMCID"
     ],
-    "previous_date_modified": "2026-10-14T09:01:17Z",
+    "previous_date_modified": "2026-12-20T20:52:04Z",
     "date_added": "2026-10-01T23:39:35Z",
-    "date_modified": "2026-12-20T20:52:04Z",
-    "zotero_version": 976
+    "date_modified": "2026-12-27T21:39:12Z",
+    "zotero_version": 982
   },
   {
     "candidate_id": "pubmed:43181332",
@@ -123,64 +211,6 @@
     "duplicate_zotero_keys": [],
     "status": "review",
     "reason": "Animal breed match does not establish NZ relevance"
-  },
-  {
-    "candidate_id": "pubmed:43211095",
-    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-002",
-        "name": "Alzheimer's disease and other dementias",
-        "matched_term": "dementia",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "created_verified",
-    "evidence_id": "E064",
-    "zotero_key": "X57TCB6H",
-    "date_added": "2026-12-20T20:52:04Z",
-    "date_modified": "2026-12-20T20:52:04Z",
-    "zotero_version": 977,
-    "source_unavailable_fields": [
-      "pages"
-    ]
-  },
-  {
-    "candidate_id": "pubmed:43210473",
-    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-002",
-        "name": "Alzheimer's disease and other dementias",
-        "matched_term": "dementia",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:43210052",
-    "title": "Abstract Supplement: Dementia Care and Psychosocial Factors.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-002",
-        "name": "Alzheimer's disease and other dementias",
-        "matched_term": "dementia",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
     "candidate_id": "pubmed:43100087",
@@ -258,17 +288,33 @@
     "zotero_key": "Y5IS5BVH",
     "evidence_id": "E046",
     "source_unavailable_fields": [],
-    "status": "metadata_updated_verified",
-    "changed_fields": [
-      "PMCID",
-      "issue",
-      "pages",
-      "volume"
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:42449205",
+    "title": "The dementia and aged care study (DACS): a cluster randomised trial of the effectiveness of multicomponent cognitive behaviour therapy for reducing depressive and anxiety symptoms in older adults living with dementia in nursing homes.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-002",
+        "name": "Alzheimer's disease and other dementias",
+        "matched_term": "dementia",
+        "basis": "explicit_title"
+      }
     ],
-    "previous_date_modified": "2026-10-14T09:01:15Z",
-    "date_added": "2026-10-01T23:39:33Z",
-    "date_modified": "2026-12-20T20:52:06Z",
-    "zotero_version": 978
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [],
+    "status": "created_verified",
+    "evidence_id": "E068",
+    "zotero_key": "T6VWDU7U",
+    "date_added": "2026-12-27T21:39:14Z",
+    "date_modified": "2026-12-27T21:39:14Z",
+    "zotero_version": 983,
+    "source_unavailable_fields": [
+      "PMCID",
+      "rights"
+    ]
   },
   {
     "candidate_id": "pubmed:42150177",
@@ -306,8 +352,20 @@
     "reason": "Neurological study focus requires review"
   },
   {
-    "candidate_id": "pubmed:41979982",
-    "title": "The Effects of Stroke on Oral Function and Oral Health: A Qualitative Study.",
+    "candidate_id": "pubmed:43211095",
+    "title": "",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "X57TCB6H"
+    ],
+    "status": "review",
+    "reason": "Missing verified PubMed title, abstract, or PMID"
+  },
+  {
+    "candidate_id": "pubmed:43101105",
+    "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
     "collection_key": "XBQFC75N",
     "condition_matches": [
       {
@@ -319,10 +377,10 @@
     ],
     "relationship_status": "catalogue linkage pending review",
     "duplicate_zotero_keys": [
-      "8PPPE9UZ"
+      "DFBDEWBC"
     ],
-    "zotero_key": "8PPPE9UZ",
-    "evidence_id": "E061",
+    "zotero_key": "DFBDEWBC",
+    "evidence_id": "E063",
     "source_unavailable_fields": [],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
@@ -355,33 +413,8 @@
     "reason": "Existing DOI, PMID, URL, or title in group library"
   },
   {
-    "candidate_id": "pubmed:42932852",
-    "title": "Differences in Epilepsy Etiology, Type, Syndrome, and Severity Between Māori and Non-Māori-Non-Pasifika Children With Epilepsy in New Zealand.",
-    "collection_key": "XBQFC75N",
-    "condition_matches": [
-      {
-        "condition_id": "NC-023",
-        "name": "Epilepsy",
-        "matched_term": "Epilepsy",
-        "basis": "explicit_title"
-      }
-    ],
-    "relationship_status": "catalogue linkage pending review",
-    "duplicate_zotero_keys": [
-      "7XUK8NGB"
-    ],
-    "zotero_key": "7XUK8NGB",
-    "evidence_id": "E056",
-    "source_unavailable_fields": [
-      "PMCID",
-      "rights"
-    ],
-    "status": "duplicate",
-    "reason": "Existing DOI, PMID, URL, or title in group library"
-  },
-  {
-    "candidate_id": "pubmed:43101105",
-    "title": "CYP2C19 and clopidogrel resistance in a Northland New Zealand stroke cohort.",
+    "candidate_id": "pubmed:41979982",
+    "title": "The Effects of Stroke on Oral Function and Oral Health: A Qualitative Study.",
     "collection_key": "XBQFC75N",
     "condition_matches": [
       {
@@ -393,10 +426,10 @@
     ],
     "relationship_status": "catalogue linkage pending review",
     "duplicate_zotero_keys": [
-      "DFBDEWBC"
+      "8PPPE9UZ"
     ],
-    "zotero_key": "DFBDEWBC",
-    "evidence_id": "E063",
+    "zotero_key": "8PPPE9UZ",
+    "evidence_id": "E061",
     "source_unavailable_fields": [],
     "status": "duplicate",
     "reason": "Existing DOI, PMID, URL, or title in group library"
@@ -447,6 +480,31 @@
     "zotero_key": "XHJ9ICA2",
     "evidence_id": "E057",
     "source_unavailable_fields": [
+      "rights"
+    ],
+    "status": "duplicate",
+    "reason": "Existing DOI, PMID, URL, or title in group library"
+  },
+  {
+    "candidate_id": "pubmed:42932852",
+    "title": "Differences in Epilepsy Etiology, Type, Syndrome, and Severity Between Māori and Non-Māori-Non-Pasifika Children With Epilepsy in New Zealand.",
+    "collection_key": "XBQFC75N",
+    "condition_matches": [
+      {
+        "condition_id": "NC-023",
+        "name": "Epilepsy",
+        "matched_term": "Epilepsy",
+        "basis": "explicit_title"
+      }
+    ],
+    "relationship_status": "catalogue linkage pending review",
+    "duplicate_zotero_keys": [
+      "7XUK8NGB"
+    ],
+    "zotero_key": "7XUK8NGB",
+    "evidence_id": "E056",
+    "source_unavailable_fields": [
+      "PMCID",
       "rights"
     ],
     "status": "duplicate",
